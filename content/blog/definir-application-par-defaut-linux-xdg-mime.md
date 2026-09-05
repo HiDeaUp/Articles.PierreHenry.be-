@@ -2,6 +2,7 @@
 title = "Définir une application par défaut sous Linux avec xdg-mime"
 slug = "definir-application-par-defaut-linux-xdg-mime"
 date = "2012-01-21T16:17:13+01:00"
+lastmod = "2026-09-05T00:00:00+00:00"
 draft = false
 description = "Comment identifier et changer l’application Linux associée à un type de fichier avec xdg-mime, sans modifier un fichier système en tant que root."
 summary = "Le bureau Linux associe les applications aux types MIME. xdg-mime permet d’identifier le type, choisir son gestionnaire et vérifier le résultat."
@@ -53,7 +54,7 @@ find /usr/share/applications ~/.local/share/applications \
   -iname '*geany*.desktop' 2>/dev/null
 ```
 
-L’identifiant donné à `xdg-mime` correspond normalement au nom du fichier, pas à son chemin complet.
+Pour une entrée directement placée dans un répertoire `applications`, l’identifiant correspond au nom du fichier. Dans un sous-répertoire, il correspond au chemin relatif dont les `/` sont remplacés par des `-`, selon la [spécification des entrées de bureau](https://specifications.freedesktop.org/desktop-entry/latest/file-naming.html). Les répertoires XDG personnalisés et les applications installées via Flatpak ou Snap peuvent utiliser d’autres emplacements. La recherche ci-dessus couvre les emplacements habituels des paquets natifs.
 
 ## Choisir l’application et vérifier le résultat
 
@@ -72,7 +73,7 @@ Je termine par un contrôle complet :
 xdg-open ./notes.txt
 ```
 
-Si une autre application s’ouvre encore, je vérifie que le fichier `.desktop` existe, déclare le bon type MIME et correspond à la valeur retournée par la requête. Les associations sont enregistrées dans des fichiers `mimeapps.list` avec un ordre de priorité défini, mais je préfère l’outil en ligne de commande pour une modification normale.
+Si une autre application s’ouvre encore, je vérifie que le fichier `.desktop` existe et déclare le bon type MIME. Je regarde aussi les associations dans les réglages du bureau : le [manuel Ubuntu](https://manpages.ubuntu.com/manpages/stonking/man1/xdg-mime.1.html) précise que la requête peut différer de ce que lance `xdg-open`, qui délègue à des outils propres au bureau. Les associations sont enregistrées dans des fichiers `mimeapps.list` avec un ordre de priorité défini.
 
 La [spécification des associations MIME de freedesktop.org](https://specifications.freedesktop.org/mime-apps/latest-single/) explique comment le gestionnaire par défaut est choisi. Le [manuel de `xdg-mime`](https://portland.freedesktop.org/doc/xdg-mime.html) décrit les commandes utilisées ici.
 
