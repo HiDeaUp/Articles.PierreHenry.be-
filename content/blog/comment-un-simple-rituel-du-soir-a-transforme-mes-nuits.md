@@ -37,7 +37,7 @@ J’ai intégré à ma routine un exercice de sophrologie simple et efficace : l
 
 ## Aller plus loin : transformer son quotidien
 
-Si tu veux approfondir cette démarche, j’ai conçu un atelier complet dédié à l’amélioration de la qualité de vie et du sommeil. Dès le premier module, on aborde le changement d’environnement et la mise en place de projets à long terme. L’objectif : ancrer ces habitudes pour que chaque soir devienne une occasion de te reconnecter à toi-même et de préparer une journée meilleure.
+Le changement d’environnement et la mise en place de projets à long terme font partie de cette démarche. L’objectif : ancrer ces habitudes pour que chaque soir devienne une occasion de te reconnecter à toi-même et de préparer une journée meilleure.
 
 En résumé, reprendre sa vie en main commence souvent par un geste simple, répété chaque soir : choisir le positif, créer une ambiance propice au repos, et s’accorder quelques minutes de respiration consciente. Ces petits rituels, loin d’être anodins, font toute la différence sur le long terme.
 

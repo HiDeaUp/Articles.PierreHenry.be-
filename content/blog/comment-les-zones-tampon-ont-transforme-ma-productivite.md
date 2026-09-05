@@ -48,4 +48,4 @@ Si tu te sens souvent sous pression, que tu as du mal à te lancer ou à décroc
 
 ---
 
-Pour aller plus loin dans l’amélioration de ta productivité et de ton quotidien, découvre [ma méthode d’immersion profonde](https://methodes.ph7.me/immersion-extreme-methode-deep) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir d’autres conseils pratiques.
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir d’autres conseils pratiques.

@@ -47,4 +47,4 @@ Demande-toi simplement : par où commencer ? Qu’est-ce que je fais maintenant,
 
 ---
 
-Pour aller plus loin et t’aider à trouver ta boussole personnelle, découvre [mon atelier sur mesure pour une Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils directement. Ta vie commence maintenant.
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils directement. Ta vie commence maintenant.

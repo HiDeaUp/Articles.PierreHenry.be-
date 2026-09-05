@@ -46,7 +46,7 @@ Je vois tellement de gens qui se plaignent sans cesse. À force de se plaindre, 
 
 Certaines actions ne font qu’augmenter la frustration. Ranger frénétiquement, râler, s’énerver contre ce qui ne dépend pas de toi… Ce n’est pas comme ça que tu trouveras la paix ou l’équilibre. Il faut apprendre à juger ce qui mérite ton énergie, à choisir tes combats. L’équilibre, c’est sans doute le plus beau cadeau que tu puisses t’offrir. Équilibrer ta vie, c’est te donner la chance de vivre la meilleure des vies.
 
-Je t’invite à agir, à prendre ta vie en main, à sortir de la plainte pour entrer dans l’action. C’est en agissant que tu feras la différence dans ton quotidien. Et si tu veux aller plus loin, mes ateliers et formations sont là pour t’accompagner vers une vie plus belle, plus productive, plus alignée avec tes aspirations.
+Je t’invite à agir, à prendre ta vie en main, à sortir de la plainte pour entrer dans l’action. C’est en agissant que tu feras la différence dans ton quotidien.
 
 ---
 

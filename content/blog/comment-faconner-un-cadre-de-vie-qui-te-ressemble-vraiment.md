@@ -56,7 +56,7 @@ Se former est essentiel, mais il ne s’agit pas d’accumuler des connaissances
 {{< figure src="https://images.unsplash.com/photo-1713942590141-caea096b039d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHw0fHxmYW1pbHklMjBsYXVnaGluZyUyMGtpdGNoZW4lMjB0YWJsZXxlbnwwfDB8fHwxNzg1NDY0MDg1fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Partager des moments vrais dans son cocon" title="Comment façonner un cadre de vie qui te ressemble vraiment" caption="Partager des moments vrais dans son cocon - Photo de [Vitaly Gariev](https://unsplash.com/@silverkblack)" >}}
 
 
-C’est pour cela que je propose des formations vivantes, mises à jour en continu, pensées pour t’accompagner dans ta progression réelle. L’idée, c’est que tu puisses passer à l’action sans attendre, avec les bons outils, au bon moment.
+L’idée, c’est que tu puisses passer à l’action sans attendre, avec les bons outils, au bon moment.
 
 ## Créer ta belle vie, sur mesure
 

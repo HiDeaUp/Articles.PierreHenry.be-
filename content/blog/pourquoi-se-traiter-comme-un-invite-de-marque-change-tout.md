@@ -48,10 +48,10 @@ Après douze ans à chercher le meilleur système pour me créer une belle vie, 
 
 ## Construire les fondations d’une belle vie
 
-Pour aller plus loin, j’ai rassemblé tout ce que j’ai appris dans une formation que je mets à jour en continu. C’est devenu mon deuxième cerveau : dès que je découvre un outil ou une méthode utile, je l’ajoute. On commence par les fondations : organiser ses journées, débroussailler ce qui encombre, poser les bases de projets à court et long terme.
+Commence par les fondations : organiser ses journées, débroussailler ce qui encombre, poser les bases de projets à court et long terme.
 
-L’objectif : te donner tous les outils pour que, dès demain, tu puisses appliquer ces principes. Pas à pas, tu transformeras ta façon de vivre et tu te sentiras plus léger, plus maître de ton quotidien.
+L’objectif : appliquer ces principes dès demain. Pas à pas, tu transformeras ta façon de vivre et tu te sentiras plus léger, plus maître de ton quotidien.
 
 ---
 
-Pour aller plus loin et découvrir tous mes outils pour créer une vie qui te ressemble, retrouve-moi dans [mon atelier sur mesure pour une Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure). Ou inscris-toi à [ma liste de contacts](https://liste.ph7.me) pour ne rien manquer de mes prochains partages.
+Inscris-toi à [ma liste de contacts](https://liste.ph7.me) pour ne rien manquer de mes prochains partages.

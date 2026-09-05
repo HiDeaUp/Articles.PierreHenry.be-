@@ -33,7 +33,7 @@ J’utilise ce système au quotidien. Parfois, je prends une photo ou une captur
 
 La force d’un cerveau numérique ne réside pas seulement dans l’accumulation de données, mais dans la façon dont tu les interprètes et les reformules avec tes propres mots. Quand je lis quelque chose qui me marque, je prends le temps de le noter, mais surtout, je l’exprime à ma manière. Cela me permet de m’approprier l’idée, de la connecter à d’autres expériences ou projets.
 
-Une phrase lue dans un livre peut me donner envie d’écrire une histoire, ou d’approfondir un sujet dans une formation. J’utilise mon deuxième cerveau pour stocker ces inspirations, les développer, et parfois les partager dans mes programmes ou formations. C’est un espace de réflexion, mais aussi d’action.
+Une phrase lue dans un livre peut me donner envie d’écrire une histoire, ou d’approfondir un sujet dans une formation. J’utilise mon deuxième cerveau pour stocker ces inspirations, les développer, et parfois les partager. C’est un espace de réflexion, mais aussi d’action.
 
 ## Un outil pour progresser et s’améliorer
 

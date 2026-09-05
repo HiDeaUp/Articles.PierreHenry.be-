@@ -41,4 +41,4 @@ Si tu es encore en train de lire ces lignes, c’est que tu fais déjà preuve d
 
 ---
 
-Pour aller plus loin dans ta progression, découvre [mon livre](https://livre.ph7.me), [ma chaîne YouTube](https://fr-youtube.ph7.me) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour ne rien manquer de mes conseils et ateliers.
+Pour aller plus loin dans ta progression, découvre [mon livre](https://livre.ph7.me), [ma chaîne YouTube](https://fr-youtube.ph7.me) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour ne rien manquer de mes conseils.

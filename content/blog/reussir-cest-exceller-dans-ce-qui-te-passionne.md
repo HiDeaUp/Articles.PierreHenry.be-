@@ -41,4 +41,4 @@ Cette attitude proactive te permet de t’élever, de devenir chaque jour une me
 
 ---
 
-Pour aller plus loin, découvre [mes ateliers et formations](https://livre.ph7.me), [ma chaîne YouTube](https://fr-youtube.ph7.me) ou abonne-toi à [ma liste de contacts](https://contacts.ph7.me). Passe à l’action, aujourd’hui.
+Pour aller plus loin, découvre [ma chaîne YouTube](https://fr-youtube.ph7.me) ou abonne-toi à [ma liste de contacts](https://contacts.ph7.me). Passe à l’action, aujourd’hui.

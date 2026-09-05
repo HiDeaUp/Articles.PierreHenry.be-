@@ -46,8 +46,6 @@ J’intègre aussi des exercices de sophrologie à ma routine. Mon préféré : 
 
 ## Approfondir ses habitudes
 
-Si tu veux aller plus loin et transformer durablement ta routine du soir, j’ai conçu un atelier dédié. Dès le premier module, on aborde le changement d’environnement et la mise en place de projets à long terme. Je mets régulièrement cet accompagnement à jour pour t’aider à instaurer des routines efficaces.
-
 ---
 
-Pour approfondir la création de routines qui changent la vie, découvre [mon atelier sur mesure pour une Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques.
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques.

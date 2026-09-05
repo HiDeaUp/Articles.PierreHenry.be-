@@ -60,9 +60,9 @@ Chacun a son propre rythme pour digérer les émotions. Certains auront besoin d
 
 ## Avancer ensemble, au même niveau
 
-Je ne propose pas ce cheminement comme un gourou sur une estrade. Je préfère l’image de l’atelier, où l’on avance ensemble, au même niveau. Comme ces serveurs en Australie qui s’accroupissent pour prendre la commande, afin d’être à la hauteur du client, je veux que tu sentes que je suis là, avec toi, pour t’accompagner. C’est dans cette proximité et cette entraide que l’on progresse vraiment.
+Je ne propose pas ce cheminement comme un gourou sur une estrade. Je préfère que l’on avance ensemble, au même niveau. Comme ces serveurs en Australie qui s’accroupissent pour prendre la commande, afin d’être à la hauteur du client, je veux que tu sentes que je suis là, avec toi, pour t’accompagner. C’est dans cette proximité et cette entraide que l’on progresse vraiment.
 
-Ce que je retire de ces ateliers, c’est autant de la gratification que du bien-être. Voir mes élèves évoluer, progresser, trouver leur voie, c’est ce qui me rend le plus heureux. Et c’est aussi ce qui me pousse à continuer à partager ces méthodes, à t’encourager à passer à l’action, aujourd’hui, pas demain.
+C’est aussi ce qui me pousse à continuer à partager ces méthodes, à t’encourager à passer à l’action, aujourd’hui, pas demain.
 
 ---
 

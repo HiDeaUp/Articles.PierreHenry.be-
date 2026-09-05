@@ -43,8 +43,8 @@ Réunir passion, sens, viabilité financière et liberté n’est pas simple. Il
 
 ## Ce que je te souhaite
 
-J’ai traversé ce cheminement, et c’est ce que je te souhaite sincèrement. Je sais que tu peux aller loin, même si le parcours reste incertain. C’est pour cela que j’ai créé la formation Belle Vie : pour t’accompagner pas à pas à bâtir une vie sur mesure, qui te ressemble. Le bonheur n’est pas une destination, mais ce voyage intérieur où tu apprends à te connaître, à t’accepter et à t’épanouir.
+J’ai traversé ce cheminement, et c’est ce que je te souhaite sincèrement. Je sais que tu peux aller loin, même si le parcours reste incertain. Le bonheur n’est pas une destination, mais ce voyage intérieur où tu apprends à te connaître, à t’accepter et à t’épanouir.
 
 ---
 
-Pour aller plus loin, découvre [ma formation Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.

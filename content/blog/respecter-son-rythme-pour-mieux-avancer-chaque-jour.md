@@ -37,7 +37,7 @@ Il ne s’agit pas de céder à la paresse, mais de respecter ton rythme. Savoir
 
 ## Fabriquer et gérer ses pics d’énergie
 
-Il est possible de “fabriquer” de l’énergie quand tu en as besoin. L’environnement joue un rôle clé : musique, ambiance, lumière, tout cela influence ton état intérieur. J’ai développé une formation complète sur la transformation de ton intérieur pour booster ton énergie (lien en description), mais tu peux déjà agir sur de petits leviers.
+Il est possible de “fabriquer” de l’énergie quand tu en as besoin. L’environnement joue un rôle clé : musique, ambiance, lumière, tout cela influence ton état intérieur. Tu peux déjà agir sur de petits leviers.
 
 Changer l’atmosphère de ta pièce, varier les activités, organiser ton espace : ces gestes simples ont un impact direct sur ton niveau d’énergie. L’idée, c’est de créer des conditions qui te soutiennent, plutôt que de lutter contre toi-même.
 

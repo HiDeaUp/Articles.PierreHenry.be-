@@ -41,4 +41,4 @@ La prochaine fois que tu sens la pression monter, essaie de ralentir. Prends dix
 
 ---
 
-Pour aller plus loin sur le slow down et retrouver un équilibre durable, découvre [ma philosophie du slow down](https://methodes.ph7.me/slow-down) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me).
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me).

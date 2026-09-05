@@ -59,9 +59,7 @@ La clé, c’est de se recentrer sur l’essentiel. De se demander ce qui est vr
 {{< figure src="https://images.unsplash.com/photo-1705165812902-0829cd52f2ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHw3fHxwZWFjZWZ1bCUyMGxha2VzaWRlJTIwcmVmbGVjdGlvbnxlbnwwfDB8fHwxNzg2MjU5MzM0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="L’horizon s’ouvre quand on simplifie" title="Comment choisir moins peut vraiment alléger ta vie" caption="L’horizon s’ouvre quand on simplifie - Photo de [Barnabas Davoti](https://unsplash.com/@davotibarna)" >}}
 
 
-Ce principe, je l’applique aussi dans mes ateliers. Je préfère parler d’atelier plutôt que de formation, parce que je veux que tu sois avec moi, au même niveau, comme un ami ou une amie. Je partage tout ce que j’ai appris, sans me placer sur un piédestal. Et surtout, je mets à jour mes ateliers en permanence, pour qu’ils restent simples, pratiques, adaptés à la réalité.
-
-Si tu veux vraiment ancrer ce changement, je t’invite à réenseigner ce que tu apprends. C’est le meilleur moyen de structurer et de renforcer tes connaissances. C’est ce que je fais moi-même : mes ateliers sont d’abord conçus pour moi, comme un deuxième cerveau, puis je les partage avec toi. Parce que transmettre, c’est aussi simplifier.
+Si tu veux vraiment ancrer ce changement, je t’invite à réenseigner ce que tu apprends. C’est le meilleur moyen de structurer et de renforcer tes connaissances. Parce que transmettre, c’est aussi simplifier.
 
 En fin de compte, la simplicité n’est pas un renoncement, mais une victoire sur l’inutile. C’est choisir ce qui compte, et laisser le reste de côté. C’est ainsi que tu pourras avancer plus léger, plus serein, et surtout, plus heureux.
 

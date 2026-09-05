@@ -41,7 +41,7 @@ Il est essentiel de savoir pourquoi tu veux cette vie extraordinaire. Sans un «
 
 ## De l’apprentissage à l’action
 
-Il y a une différence entre apprendre passivement et apprendre activement. Lire, regarder des vidéos, accumuler des connaissances, c’est utile, mais ce n’est qu’un début. Rien ne se concrétise tant que tu ne passes pas à l’action. Ma méthode, dans mes formations comme dans ma vie, c’est d’appliquer immédiatement ce que j’apprends. Tu découvres un principe ? Mets-le en pratique dès que possible. C’est ainsi que tu progresses vraiment et que tu transformes des idées en résultats.
+Il y a une différence entre apprendre passivement et apprendre activement. Lire, regarder des vidéos, accumuler des connaissances, c’est utile, mais ce n’est qu’un début. Rien ne se concrétise tant que tu ne passes pas à l’action. Ma méthode, c’est d’appliquer immédiatement ce que j’apprends. Tu découvres un principe ? Mets-le en pratique dès que possible. C’est ainsi que tu progresses vraiment et que tu transformes des idées en résultats.
 
 Tu n’as pas besoin d’attendre d’être prêt ou d’avoir tout compris. L’essentiel est d’oser le premier pas, puis d’ajuster en chemin. Ce passage à l’action, même imparfait, fait la différence entre une vie rêvée et une vie vécue.
 

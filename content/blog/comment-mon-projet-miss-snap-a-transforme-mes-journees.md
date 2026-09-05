@@ -52,4 +52,4 @@ Identifie ce qui t’anime vraiment, consacre-y un peu de temps chaque jour, et 
 
 ---
 
-Pour aller plus loin dans l’amélioration de ton quotidien, découvre [ma formation Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.

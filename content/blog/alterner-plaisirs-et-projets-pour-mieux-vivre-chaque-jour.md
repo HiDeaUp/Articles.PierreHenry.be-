@@ -58,8 +58,8 @@ Voici quelques pistes concrètes issues de mon expérience :
 - Alterne plaisirs et projets pour garder ton énergie.
 - Rappelle-toi que la vie n’est pas toujours juste, mais qu’elle regorge d’opportunités.
 
-Ce travail sur le mental n’est jamais terminé, mais chaque pas compte. Si tu veux aller plus loin, j’ai créé un atelier sur mesure pour t’accompagner dans la création d’une vie belle et alignée avec tes envies.
+Ce travail sur le mental n’est jamais terminé, mais chaque pas compte.
 
 ---
 
-Pour explorer plus en profondeur la création d’une vie sur mesure, découvre [mon atelier Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.

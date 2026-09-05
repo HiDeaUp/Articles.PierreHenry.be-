@@ -109,4 +109,4 @@ Prends des notes, analyse tes progrès, célèbre chaque petite victoire. Et sur
 
 ---
 
-Si tu veux aller plus loin et transformer ton style de vie autour de ton activité, découvre [mon atelier Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure). Pour des conseils réguliers et des ressources exclusives, rejoins [ma liste de contacts](https://contacts.ph7.me).
+Pour des conseils réguliers et des ressources exclusives, rejoins [ma liste de contacts](https://contacts.ph7.me).

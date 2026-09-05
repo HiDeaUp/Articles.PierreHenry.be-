@@ -47,16 +47,14 @@ Imagine que tu crées du contenu pour Amélie, passionnée de lecture, ou pour J
 
 ## Créer pour soi… et pour les autres
 
-Tout ce que je partage, je le crée d’abord pour moi. C’est ma façon de structurer ce que j’apprends, de renforcer mes connaissances, de bâtir mon « deuxième cerveau ». Mais il arrive un moment où il faut partager ce que l’on a construit. C’est pour cela que j’ouvre mes ateliers à d’autres, même si je veux qu’ils restent précieux, comme un diamant rare.
+Tout ce que je partage, je le crée d’abord pour moi. C’est ma façon de structurer ce que j’apprends, de renforcer mes connaissances, de bâtir mon « deuxième cerveau ». Mais il arrive un moment où il faut partager ce que l’on a construit.
 
 {{< figure src="https://images.unsplash.com/photo-1650978810641-6610f4b6d15a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHw0fHxoYW5kcyUyMGJ1aWxkaW5nJTIwd29vZGVuJTIwcHV6emxlfGVufDB8MHx8fDE3ODU0NTU2NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Redéfinir la valeur de la réussite" title="Pourquoi j’ai choisi de vivre selon mes propres règles en 2026" caption="Redéfinir la valeur de la réussite - Photo de [Vardan Papikyan](https://unsplash.com/@varpap)" >}}
 
 
-Je ne laisse pas mes ateliers ouverts en permanence, car je veux préserver leur valeur. Quand tu t’inscris, tu as accès à vie, et je mets régulièrement le contenu à jour. Mais si tu attends trop longtemps, les portes se ferment. La rareté fait la valeur, et je veux que chaque participant se sente privilégié.
-
 ## Oser avancer, pas après pas
 
-La vie est courte, et elle ne t’attend pas. Si tu veux aller loin, avance, même à petits pas, mais sans t’arrêter. Sois passionné par ce que tu fais, reste à l’écoute de ton public, ajuste ton cap quand il le faut, et surtout, n’aie pas peur de te lancer. Même si tu as déjà suivi des formations ailleurs, je suis convaincu que tu trouveras dans mes ateliers une approche différente, plus humaine, plus proche de tes besoins réels.
+La vie est courte, et elle ne t’attend pas. Si tu veux aller loin, avance, même à petits pas, mais sans t’arrêter. Sois passionné par ce que tu fais, reste à l’écoute de ton public, ajuste ton cap quand il le faut, et surtout, n’aie pas peur de te lancer.
 
 Je te souhaite sincèrement d’aller très loin, de réaliser ce qui te tient à cœur, et de construire une vie sur mesure, à ton image.
 

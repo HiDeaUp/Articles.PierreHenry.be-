@@ -22,7 +22,7 @@ Derrière moi, les avions décollent et atterrissent. Ce décor d’aéroport sy
 
 Chaque jour, je prends deux ou trois photos pour garder une trace concrète de mes moments clés. Avant, j’utilisais l’application Day One pour écrire ce que j’avais mangé, ressenti ou accompli. Aujourd’hui, la simplicité de l’image a remplacé la lourdeur du texte quotidien. Prendre une photo, c’est faire le tri dans ce qui compte vraiment.
 
-Cette recherche de simplicité guide mes choix. J’utilise des applications minimalistes pour organiser mes idées et mes ateliers. J’ai même développé Meal Snap, une application qui scanne les repas, donne une évaluation nutritionnelle et suit la progression sans fonctionnalités inutiles. L’idée : faire moins, mais mieux. Plutôt que de tout vouloir faire et mal faire, je cible l’essentiel.
+Cette recherche de simplicité guide mes choix. J’utilise des applications minimalistes pour organiser mes idées. J’ai même développé Meal Snap, une application qui scanne les repas, donne une évaluation nutritionnelle et suit la progression sans fonctionnalités inutiles. L’idée : faire moins, mais mieux. Plutôt que de tout vouloir faire et mal faire, je cible l’essentiel.
 
 Ce principe s’applique à tout : moins d’applications sur mon téléphone, moins de vêtements inutilisés, moins de gadgets. Accumuler pour stocker n’a aucun sens. Chaque objet ou habitude superflue est une distraction qui t’éloigne de ta passion.
 

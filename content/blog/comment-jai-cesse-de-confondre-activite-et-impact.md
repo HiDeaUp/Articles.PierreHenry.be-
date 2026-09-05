@@ -43,7 +43,7 @@ Pour les micro-tâches, j’utilise une application de liste (pour moi, THNG S3,
 
 ## Une productivité sereine
 
-Mon objectif n’est pas de remplir mes journées à tout prix, ni de sacrifier mon bien-être à la productivité. Je veux être heureux, vivre sereinement, sans stress inutile. C’est dans cet esprit que j’ai créé ma méthode d’immersion profonde : pour apprendre à avoir de l’impact sans s’épuiser, sans tomber dans le piège du “toujours plus”.
+Mon objectif n’est pas de remplir mes journées à tout prix, ni de sacrifier mon bien-être à la productivité. Je veux être heureux, vivre sereinement, sans stress inutile. Je veux apprendre à avoir de l’impact sans m’épuiser, sans tomber dans le piège du “toujours plus”.
 
 {{< figure src="https://images.unsplash.com/photo-1681965825791-7befca134490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHw0fHxoYW5kJTIwbW92aW5nJTIwdGFzayUyMHRvJTIwZG9uZSUyMGJvYXJkfGVufDB8MHx8fDE3ODU0NTgzNTN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="L’union fait la force, pas la dispersion" title="Comment j’ai cessé de confondre activité et impact" caption="L’union fait la force, pas la dispersion - Photo de [Shrikant Ambawale](https://unsplash.com/@ishrikant)" >}}
 
@@ -56,4 +56,4 @@ Le meilleur moment pour agir, c’est aujourd’hui. Remettre à demain ne sert 
 
 ---
 
-Pour aller plus loin et découvrir comment créer plus d’impact sans t’épuiser, retrouve-moi sur [ma formation immersion profonde](https://methodes.ph7.me/immersion-extreme-methode-deep) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me).
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me).

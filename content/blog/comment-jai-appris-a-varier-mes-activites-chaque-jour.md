@@ -57,7 +57,3 @@ J’observe ces différences de paradigme entre générations, mais aussi au sei
 En résumé, la clé d’une journée équilibrée est d’alterner différents pôles d’activité, de varier son alimentation, et de s’ouvrir à des personnes et des idées différentes. Cela demande parfois de sortir de sa zone de confort, mais le bénéfice est réel.
 
 Si tu sens que tes journées manquent de diversité ou d’équilibre, commence par identifier les pôles qui te manquent. Ajoute une activité physique si tu passes trop de temps devant un écran, ou prends le temps de discuter avec quelqu’un qui ne pense pas comme toi. Petit à petit, tu verras ton quotidien se transformer.
-
----
-
-Pour aller plus loin et explorer d’autres façons d’équilibrer ta vie, découvre [mon atelier Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure), un accompagnement évolutif pour améliorer tous les aspects de ton quotidien.

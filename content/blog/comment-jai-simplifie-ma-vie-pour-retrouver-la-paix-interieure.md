@@ -52,4 +52,4 @@ Ce système m’a permis de retrouver clarté, énergie et paix intérieure. Je 
 
 ---
 
-Pour aller plus loin et découvrir comment créer un job qui te ressemble vraiment, jette un œil à [mon atelier Lifestyle Job](https://methodes.ph7.me/creer-un-lifestyle-job) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils exclusifs.
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils exclusifs.

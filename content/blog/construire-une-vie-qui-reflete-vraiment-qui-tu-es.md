@@ -38,6 +38,6 @@ En adoptant cette approche, tu ne laisses plus la place à la procrastination. T
 
 ## Prendre la main sur sa vie
 
-Ce chemin, tu n’as pas à le parcourir seul. Parfois, il suffit d’un accompagnement, d’un regard extérieur, pour oser franchir le pas. Je te propose de t’accompagner dans la construction de ta propre vie. Ensemble, nous pouvons poser les premières pierres de cette existence qui te ressemble, dès aujourd’hui, avant même d’aller te coucher.
+Ce chemin, tu n’as pas à le parcourir seul. Parfois, il suffit d’un accompagnement, d’un regard extérieur, pour oser franchir le pas. Tu peux poser les premières pierres de cette existence qui te ressemble, dès aujourd’hui.
 
 Pour aller plus loin et découvrir comment créer une vie qui te reflète vraiment, retrouve [mon livre](https://livre.ph7.me) ou rejoins [ma liste de contacts](https://contacts.ph7.me).

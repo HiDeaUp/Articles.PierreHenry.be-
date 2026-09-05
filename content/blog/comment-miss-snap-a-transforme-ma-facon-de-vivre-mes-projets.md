@@ -42,4 +42,4 @@ La vie est trop courte pour remettre à demain ce qui peut te rendre heureux auj
 
 ---
 
-Pour aller plus loin dans l’amélioration de ton quotidien, découvre [ma formation Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources.
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources.

@@ -52,7 +52,7 @@ L’important, c’est de faire de ton intérieur un allié, un espace qui te po
 
 ## Ose investir dans ton bien-être
 
-Si tu veux aller plus loin, j’ai conçu un atelier “Intérieur qui Propulse” pour t’aider à optimiser ton espace, quel qu’il soit, et à en faire un moteur de succès. Que tu sois dans un studio minuscule ou dans un logement qui ne te plaît pas, il y a toujours des solutions à portée de main.
+Que tu sois dans un studio minuscule ou dans un logement qui ne te plaît pas, il y a toujours des solutions à portée de main.
 
 Si tu préfères le format livre, j’ai aussi écrit “Votre succès n’est pas loin”, un guide pour t’aider à franchir un cap dans ta vie personnelle et professionnelle. Je t’invite à le découvrir et à relever le défi de le lire en entier pour te faire ta propre idée.
 

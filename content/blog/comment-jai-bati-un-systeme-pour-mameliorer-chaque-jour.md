@@ -33,7 +33,7 @@ Il n’est pas nécessaire de conserver toutes les notes précédentes : seule
 
 Cette méthode produit un effet cumulé, similaire aux intérêts composés : chaque jour, tu gagnes un peu plus que la veille. Ce n’est pas spectaculaire sur le moment, mais au fil des semaines et des mois, la différence devient significative. En t’interrogeant chaque soir et en mettant en œuvre les ajustements identifiés, tu avances vers une version de toi-même plus alignée avec tes aspirations. Ce n’est pas une révolution, mais une évolution constante.
 
-Voilà, j’espère que cette méthode t’aidera. Si tu veux aller plus loin, j’ai conçu un atelier appelé « belle vie » que tu trouveras sur mon site [pierrwriter.compwriter.com](https://pierrwriter.compwriter.com), rubrique « mes méthodologies ». Je t’attends de l’autre côté. À très bientôt.
+Voilà, j’espère que cette méthode t’aidera. À très bientôt.
 
 ---
 

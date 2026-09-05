@@ -72,4 +72,4 @@ Ces petits ajustements, constants et réguliers, font toute la différence. Pas 
 
 ---
 
-Pour aller plus loin et transformer ton style de vie, découvre [mon atelier Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques. Profite pleinement de chaque journée !
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques. Profite pleinement de chaque journée !

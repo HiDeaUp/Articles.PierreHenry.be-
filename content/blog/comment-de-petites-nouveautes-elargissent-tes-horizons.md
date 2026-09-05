@@ -50,10 +50,8 @@ C’est en multipliant ces petits pas hors de ta routine que tu apprivoises la n
 
 ## Construire une vie qui te ressemble
 
-Si tu veux aller plus loin, j’ai créé un atelier qui s’appelle Belle Vie. Cet atelier évolue avec moi : j’y ajoute ou retire des modules selon mes découvertes, lectures, conférences ou livres audio. J’y ai mis tout ce que j’ai appris ces dix dernières années, avec l’intention de transmettre ce qui m’a vraiment aidé à transformer mon style de vie.
-
 Mon souhait, c’est que tu puisses, toi aussi, façonner un monde intérieur qui élargit tes horizons, un monde où chaque jour devient une occasion de te réinventer.
 
 ---
 
-Pour aller plus loin, découvre [mon atelier Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et inspirations.
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et inspirations.

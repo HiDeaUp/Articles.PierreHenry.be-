@@ -43,7 +43,7 @@ YouTube, par exemple, est un terrain pour se promotionner, pour expliquer pourqu
 
 Bien s’organiser, ce n’est pas remplir son agenda à ras bord. C’est savoir où va ton temps, pourquoi tu fais ce que tu fais, et comment chaque action s’inscrit dans une vision plus large. L’efficacité, c’est choisir les bonnes batailles, utiliser les bons outils, et ne pas s’acharner inutilement. C’est aussi préserver son énergie, son enthousiasme, son épanouissement.
 
-J’ai conçu une formation sur l’immersion profonde, où l’on travaille sur le focus, la concentration, et la manière de transformer le travail en passion. L’idée, c’est de créer un cocon où tu peux accomplir plus, sans sacrifier ton bonheur. L’organisation devient alors un levier d’épanouissement, pas une contrainte.
+L’idée, c’est de créer un cocon où tu peux accomplir plus, sans sacrifier ton bonheur. L’organisation devient alors un levier d’épanouissement, pas une contrainte.
 
 ## Passe à l’action
 

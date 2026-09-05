@@ -26,7 +26,7 @@ Ce que j’ai constaté, c’est que les projets de long terme, ceux qui te pass
 
 Quand tu n’as rien de prévu, rien qui t’attire, tu risques de sombrer dans une forme de lassitude, voire de déprime. Mais dès que tu as un projet qui te transporte, tout change. Tu es à l’affût de nouvelles opportunités, tu cherches à progresser, tu te sens vivant. C’est ce que je t’invite à faire : trouver ton projet de vie, celui qui te donnera envie de te lever chaque matin.
 
-C’est tout l’objet de mon atelier Belle Vie, où je t’accompagne pas à pas pour créer ce projet qui te ressemble et pour bâtir une vie qui te plaît vraiment. Une belle vie, c’est une vie où tu réalises des choses pour toi, où tu avances vers ce qui t’anime.
+Une belle vie, c’est une vie où tu réalises des choses pour toi, où tu avances vers ce qui t’anime.
 
 {{< figure src="https://images.unsplash.com/photo-1758275557490-ab6edb971ee7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHw0fHxmcmllbmRzJTIwbGF1Z2hpbmclMjBvdXRkb29yJTIwcGljbmljfGVufDB8MHx8fDE3ODYyNTY5MzN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="L’énergie de la passion partagée entre amis" title="Ce que j’ai découvert en cherchant ma mission de vie" caption="L’énergie de la passion partagée entre amis - Photo de [Vitaly Gariev](https://unsplash.com/@silverkblack)" >}}
 

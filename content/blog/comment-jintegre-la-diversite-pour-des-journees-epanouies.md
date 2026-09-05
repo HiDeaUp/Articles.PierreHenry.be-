@@ -58,4 +58,4 @@ Si tu sens que tes journées manquent d’équilibre, ou si tu es curieux de dé
 
 ---
 
-Pour aller plus loin et transformer ton quotidien, découvre [l’atelier Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure), une méthode évolutive pour créer une vie qui te ressemble vraiment. Ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.

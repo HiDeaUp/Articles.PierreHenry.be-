@@ -35,8 +35,8 @@ Ce que je vis avec mon application, tu peux l’appliquer à ta propre vie. Il n
 
 Engage-toi à y consacrer un peu de temps chaque jour, même si ce n’est qu’une demi-heure. La régularité transforme une simple envie en véritable moteur de bien-être. Et n’oublie pas de porter un regard lucide sur tes habitudes : parfois, un petit ajustement suffit pour enclencher une dynamique positive.
 
-Si tu veux aller plus loin, j’ai conçu une formation dédiée à la transformation du quotidien, pour t’aider à bâtir une vie qui te ressemble vraiment. Mais l’essentiel, c’est de commencer, d’oser, de foncer. La vie est trop courte pour passer à côté de ce qui compte vraiment.
+L’essentiel, c’est de commencer, d’oser, de foncer. La vie est trop courte pour passer à côté de ce qui compte vraiment.
 
 ---
 
-Pour aller plus loin, découvre [ma formation Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.

@@ -33,8 +33,6 @@ Investir du temps dans tes projets, c’est aussi investir sur toi-même. Tu dé
 
 Le meilleur moment pour agir, c’est maintenant. Pas besoin d’attendre des conditions parfaites. Même un petit pas suffit pour clarifier tes envies et construire une vie à ton image.
 
-Si tu veux aller plus loin, tu trouveras mes formations en description pour t’aider à améliorer ta vie et clarifier tes objectifs. Tous les outils sont à ta disposition pour avancer à ton rythme.
-
 ---
 
 Pour continuer à façonner une vie qui te ressemble, découvre [mon livre](https://livre.ph7.me) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me).

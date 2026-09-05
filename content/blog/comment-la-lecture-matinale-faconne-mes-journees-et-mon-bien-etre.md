@@ -54,7 +54,7 @@ Au fil des années, j’ai compris que l’immersion – se créer des bulles d�
 {{< figure src="https://images.unsplash.com/photo-1783340255085-c92bb647ff4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHwxfHxjb21pYyUyMGJvb2slMjBwYWdlcyUyMHdlZWtlbmQlMjB0YWJsZXxlbnwwfDB8fHwxNzg1NDU3NDU0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Le café et les livres, mon rituel vital" title="Comment la lecture matinale façonne mes journées et mon bien-être" caption="Le café et les livres, mon rituel vital - Photo de [Hatice Avcı](https://unsplash.com/@haticeavcidemir)" >}}
 
 
-C’est cette approche que je partage dans mon atelier « Immersion profonde » : apprendre à structurer ses journées autour de pôles immersifs, à rebâtir son organisation pour qu’elle serve à la fois la productivité et le bien-être. Le bonheur est la fondation de tout le reste. Si tu cherches à accomplir plus sans aimer ta vie, tu finiras frustré et inefficace. En cultivant des routines qui te ressemblent, tu poses les bases d’une croissance durable.
+L’idée est de structurer ses journées autour de pôles immersifs, de rebâtir son organisation pour qu’elle serve à la fois la productivité et le bien-être. Le bonheur est la fondation de tout le reste. Si tu cherches à accomplir plus sans aimer ta vie, tu finiras frustré et inefficace. En cultivant des routines qui te ressemblent, tu poses les bases d’une croissance durable.
 
 ## Comment instaurer ta propre routine matinale immersive ?
 
@@ -68,4 +68,4 @@ Ce sont ces petits choix, répétés chaque jour, qui font la différence sur le
 
 ---
 
-Pour aller plus loin dans l’organisation immersive et la création de routines qui te propulsent, découvre [mon atelier Immersion Profonde](https://methodes.ph7.me/immersion-extreme-methode-deep) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques.
+Rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques.

@@ -47,7 +47,7 @@ Ce que tu sais aujourd’hui, ce que tu aurais aimé apprendre il y a un an ou d
 
 Tu n’as pas besoin de créer trois heures de contenu d’un coup. Découpe en modules de dix minutes. C’est ce que je fais : dix minutes, c’est accessible à tous. Prends l’exemple de la douche : on croit que ça prend cinq minutes, mais entre se déshabiller, se laver, se sécher, s’habiller à nouveau, ça fait bien un quart d’heure. Tu as donc dix minutes à consacrer à ton projet, chaque jour.
 
-Prépare tes sujets à l’avance. Même dans le train, tu peux réfléchir à ce que tu vas créer. J’ai moi-même enregistré une formation dans un train, disponible sur ma plateforme. Dix minutes par jour, ça fait soixante-dix minutes par semaine. C’est l’accumulation qui fait la différence, comme une randonnée où chaque pas compte.
+Prépare tes sujets à l’avance. Même dans le train, tu peux réfléchir à ce que tu vas créer. Dix minutes par jour, ça fait soixante-dix minutes par semaine. C’est l’accumulation qui fait la différence, comme une randonnée où chaque pas compte.
 
 ## La méthode des chaînes d’habitudes
 
@@ -68,4 +68,4 @@ Crois en toi. Visualise ta journée idéale, puis avance, pas à pas. La vie est
 
 ---
 
-Pour aller plus loin, découvre [mes formations](https://pierrgroater.com) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques et mes ressources exclusives. Passe à l’action, aujourd’hui.
+Pour aller plus loin, rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils pratiques et mes ressources exclusives. Passe à l’action, aujourd’hui.

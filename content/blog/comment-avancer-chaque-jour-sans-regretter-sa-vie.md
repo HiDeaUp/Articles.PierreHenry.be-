@@ -62,4 +62,4 @@ Finalement, la question à te poser chaque jour, c’est : quelle est la petit
 
 ---
 
-Pour aller plus loin dans ta progression personnelle, découvre [ma formation Belle Vie](https://methodes.ph7.me/belle-vie-la-formation-sur-mesure) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.

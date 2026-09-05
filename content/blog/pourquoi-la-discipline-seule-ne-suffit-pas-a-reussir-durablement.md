@@ -66,7 +66,7 @@ Tout repose sur la persévérance et la confiance en soi. Si tu crois en toi, tu
 
 La vie est trop courte pour accepter des freins qui pourraient être levés. Le meilleur moment pour agir, c’est maintenant. Pas demain, pas quand les conditions seront parfaites. Aujourd’hui.
 
-Si tu veux aller plus loin, j’ai conçu une formation “Belle Vie” pour t’aider à mettre en place les outils et routines qui te permettront de créer la vie de tes rêves. Mais quoi que tu choisisses, retiens ceci : tu mérites une vie qui te propulse vers le haut. Crois en toi, avance, et deviens l’acteur de ta réussite.
+Retiens ceci : tu mérites une vie qui te propulse vers le haut. Crois en toi, avance, et deviens l’acteur de ta réussite.
 
 ---
 

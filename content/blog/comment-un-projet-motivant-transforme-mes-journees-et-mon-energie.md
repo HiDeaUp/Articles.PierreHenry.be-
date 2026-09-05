@@ -31,7 +31,7 @@ Je t’invite à trouver ce qui te motive vraiment. Crée un projet, même modes
 
 Ne te demande pas sans cesse où ce chemin va te mener. Profite du moment présent, de ce que tu construis ici et maintenant. C’est en agissant aujourd’hui, en investissant sur toi-même, que tu poses les bases de grandes choses. Le meilleur moment pour commencer, c’est maintenant.
 
-Si tu veux aller plus loin, tu trouveras en description mes ressources et formations pour t’aider à bâtir un style de vie qui te correspond. Mais le plus important, c’est d’agir. Crois en toi, commence à créer, et laisse-toi porter par cette énergie nouvelle.
+Le plus important, c’est d’agir. Crois en toi, commence à créer, et laisse-toi porter par cette énergie nouvelle.
 
 ---
 

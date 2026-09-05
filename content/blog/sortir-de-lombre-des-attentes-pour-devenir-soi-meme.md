@@ -52,10 +52,10 @@ Il faut savoir dire stop. Prendre sa vie en main, ce n’est pas seulement avoir
 
 ## S’équiper pour avancer sans sacrifier son bonheur
 
-Pour t’aider à sortir de cette routine et à devenir plus productif sans sacrifier ton bien-être, j’ai conçu une formation que je mets régulièrement à jour : “Immersion profonde”. Elle t’aide à gagner en efficacité, à avancer concrètement sur tes projets, tout en préservant ton niveau de bonheur. Trop souvent, les méthodes de productivité se résument à “travailler plus dur, être plus rigoureux”, au détriment de l’épanouissement personnel.
+Trop souvent, les méthodes de productivité se résument à “travailler plus dur, être plus rigoureux”, au détriment de l’épanouissement personnel.
 
-Dans “Immersion profonde”, je t’accompagne pour débroussailler ton quotidien, poser des bases solides, et surtout, garder le plaisir au cœur de ta démarche. Ce n’est pas une course à la performance, mais une invitation à te réaliser pleinement, à ne plus remettre à plus tard ce qui compte vraiment pour toi.
+Tu peux commencer par débroussailler ton quotidien, poser des bases solides, et surtout, garder le plaisir au cœur de ta démarche. Ce n’est pas une course à la performance, mais une invitation à te réaliser pleinement, à ne plus remettre à plus tard ce qui compte vraiment pour toi.
 
 ---
 
-Si tu veux aller plus loin et transformer concrètement ta façon de vivre et de travailler, découvre [ma formation “Immersion profonde”](https://methodes.ph7.me/un-interieur-qui-te-propulse) ou inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.
+Inscris-toi à [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes conseils et ressources exclusives.

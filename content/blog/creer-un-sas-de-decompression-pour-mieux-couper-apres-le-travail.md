@@ -62,4 +62,4 @@ Ce sas me permet de recharger mes batteries et de reprendre de l’énergie pour
 
 ---
 
-Si tu veux aller plus loin dans ton bien-être et ta productivité, découvre mon atelier [Immersion Profonde](https://methodes.ph7.me/immersion-extreme-methode-deep) ou inscris-toi à [ma liste de contacts](https://liste.ph7.me) pour recevoir mes conseils exclusifs. Prends soin de toi, et n’oublie pas : ton sas de décompression, c’est la clé pour une vie plus équilibrée.
+Inscris-toi à [ma liste de contacts](https://liste.ph7.me) pour recevoir mes conseils exclusifs. Prends soin de toi, et n’oublie pas : ton sas de décompression, c’est la clé pour une vie plus équilibrée.

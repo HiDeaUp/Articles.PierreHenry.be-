@@ -18,7 +18,7 @@ source_youtube = "https://www.youtube.com/watch?v=s2UkRenHLLI"
 
 Il arrive un moment précis où tu réalises que la vie que tu mènes n’est pas vraiment la tienne. Peut-être as-tu suivi, presque sans t’en rendre compte, le chemin tracé par ta famille, tes amis ou la société. Les choix semblaient déjà faits pour toi : études, métier, lieu de vie. Tu as reproduit les décisions de tes frères, de tes sœurs ou de tes camarades, simplement parce que c’était la voie la plus évidente. On aime rester proche de ceux qu’on connaît, faire comme tout le monde. Mais à force de marcher dans les traces des autres, on oublie de s’écouter soi-même.
 
-J’ai observé ce phénomène chez les personnes qui participent à mes ateliers. Beaucoup veulent créer une vie qui leur ressemble, mais se heurtent à la pression de l’éducation, des attentes parentales ou du regard des autres. On prend des décisions pour plaire, on se conforme à des modèles qui ne nous correspondent pas. Pendant ce temps, la vie passe. On se persuade qu’on aura toujours le temps de changer, de recommencer, de choisir enfin pour soi.
+Beaucoup de personnes veulent créer une vie qui leur ressemble, mais se heurtent à la pression de l’éducation, des attentes parentales ou du regard des autres. On prend des décisions pour plaire, on se conforme à des modèles qui ne nous correspondent pas. Pendant ce temps, la vie passe. On se persuade qu’on aura toujours le temps de changer, de recommencer, de choisir enfin pour soi.
 
 ## Le temps, la vraie richesse
 

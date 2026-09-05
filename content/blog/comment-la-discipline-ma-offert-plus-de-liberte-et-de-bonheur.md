@@ -47,9 +47,6 @@ La discipline n’est pas un carcan. C’est un outil pour façonner ta vie à t
 
 {{< figure src="https://images.unsplash.com/photo-1635880431084-bccf4ae5f0cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHw0fHxkZXNrJTIwd2l0aCUyMHBsYW5uZXIlMjBzdW5saWdodHxlbnwwfDB8fHwxNzg2MjUzMzMxfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Chaque routine éclaire ma liberté intérieure" title="Comment la discipline m’a offert plus de liberté et de bonheur" caption="Chaque routine éclaire ma liberté intérieure - Photo de [Romina Mosquera](https://unsplash.com/@artistadementira)" >}}
 
-
-Si tu veux aller plus loin, j’ai conçu des ateliers pour t’aider à approfondir ces sujets : « Immersion profonde » et « Un intérieur qui propulse ». Tu trouveras les liens en description ou sur mon site. J’y partage tout ce que j’ai appris et mis en pratique, pour que tu puisses, toi aussi, transformer tes habitudes et ton environnement.
-
 Je te souhaite de devenir pleinement conscient de l’importance d’investir sur toi-même. Chaque jour compte. La discipline n’est pas un sacrifice, c’est le plus beau cadeau que tu puisses te faire.
 
 ---

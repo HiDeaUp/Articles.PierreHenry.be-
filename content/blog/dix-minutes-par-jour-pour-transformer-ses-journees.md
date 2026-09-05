@@ -44,4 +44,4 @@ Le meilleur moment pour passer à l’action, c’est aujourd’hui. Commence ma
 
 ---
 
-Pour aller plus loin dans la création d’une vie qui te ressemble, découvre [mon livre](https://livre.ph7.me) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes prochains conseils et ateliers.
+Pour aller plus loin dans la création d’une vie qui te ressemble, découvre [mon livre](https://livre.ph7.me) ou rejoins [ma liste de contacts](https://contacts.ph7.me) pour recevoir mes prochains conseils.

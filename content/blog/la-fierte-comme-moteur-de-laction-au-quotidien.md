@@ -31,7 +31,7 @@ Je commence par quelque chose de simple, réalisable en une journée ou en quelq
 
 Ce cheminement, je l’expérimente au quotidien. Il ne s’agit pas de tout changer d’un coup, mais d’avancer étape par étape. Chaque petite victoire nourrit la suivante. C’est ainsi que je construis une motivation durable, fondée sur le plaisir d’accomplir et la satisfaction personnelle.
 
-Si tu veux approfondir ces méthodes, je les partage dans mon atelier « Belle Vie ». Mais retiens surtout ceci : la motivation se cultive chaque jour, par des actions concrètes et une organisation adaptée à tes envies.
+Retiens surtout ceci : la motivation se cultive chaque jour, par des actions concrètes et une organisation adaptée à tes envies.
 
 ---
 
