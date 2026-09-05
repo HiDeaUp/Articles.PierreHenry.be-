@@ -2,6 +2,7 @@
 title = "Exécuter un programme externe depuis PHP sans commande shell fragile"
 slug = "executer-programme-externe-php-en-securite"
 date = "2012-03-02T00:32:57+01:00"
+lastmod = "2026-09-05T00:00:00+00:00"
 draft = false
 description = "Une méthode pratique pour lancer un programme depuis PHP avec un exécutable fixe, des arguments séparés, un délai maximal et des erreurs contrôlées."
 summary = "PHP peut lancer un autre programme, mais assembler une commande shell avec des entrées externes crée un risque inutile. Je préfère des arguments séparés et des limites explicites."
@@ -30,41 +31,72 @@ Dans un projet Composer, le [composant Process de Symfony](https://symfony.com/d
 composer require symfony/process
 ```
 
-Voici un exemple court avec une liste de valeurs autorisées :
+Voici un exemple complet en ligne de commande. Il nécessite PHP CLI et Composer. Dans le répertoire du projet, le fichier `run.php` contient :
 
 ```php
 <?php
 
-use Symfony\Component\Process\Exception\ProcessFailedException;
+use Symfony\Component\Process\Exception\ProcessTimedOutException;
+use Symfony\Component\Process\Exception\RuntimeException as ProcessRuntimeException;
 use Symfony\Component\Process\Process;
 
-$mode = $_POST['mode'] ?? '';
+require __DIR__ . '/vendor/autoload.php';
+
+if (PHP_SAPI !== 'cli') {
+    exit('Lancez cet exemple en ligne de commande.');
+}
+
+$mode = $argv[1] ?? 'preview';
 $allowedModes = ['preview', 'export'];
 
 if (!in_array($mode, $allowedModes, true)) {
-    throw new InvalidArgumentException('Mode non pris en charge.');
+    fwrite(STDERR, "Mode non pris en charge.\n");
+    exit(2);
 }
 
-$phpBinary = '/usr/bin/php'; // Chemin fixe dans la configuration du déploiement.
+$phpBinary = PHP_BINARY;
 
 $process = new Process([
     $phpBinary,
     __DIR__ . '/worker.php',
     '--mode',
     $mode,
-]);
+], __DIR__);
 $process->setTimeout(30);
 
 try {
     $process->mustRun();
-    $result = trim($process->getOutput());
-} catch (ProcessFailedException $exception) {
-    // Enregistrer l’échec sans exposer la commande à l’utilisateur.
-    throw new RuntimeException('Le worker a échoué.', 0, $exception);
+    echo $process->getOutput();
+} catch (ProcessTimedOutException $exception) {
+    fwrite(STDERR, "Le worker a dépassé le délai autorisé.\n");
+    exit(1);
+} catch (ProcessRuntimeException $exception) {
+    fwrite(STDERR, "Le worker n’a pas pu terminer.\n");
+    exit(1);
 }
 ```
 
-L’exécutable et chaque argument occupent une entrée distincte. Je conserve le chemin du binaire PHP dans la configuration du déploiement et je le vérifie au démarrage de l’application. Je ne concatène pas `$mode` dans une commande shell. Symfony recommande ce format, car il gère les arguments et évite de faire appel à des fonctions du shell dont le programme n’a pas besoin.
+À côté, le fichier `worker.php` contient une petite démonstration qui affiche le mode accepté. Il n’exporte aucune donnée :
+
+```php
+<?php
+
+$options = getopt('', ['mode:']);
+$mode = $options['mode'] ?? '';
+
+if (!in_array($mode, ['preview', 'export'], true)) {
+    fwrite(STDERR, "Mode non pris en charge.\n");
+    exit(2);
+}
+
+echo "Mode: {$mode}\n";
+```
+
+La commande `php run.php preview` affiche `Mode: preview`. Un argument non autorisé arrête le script avant le lancement du worker. Un échec du worker et un dépassement de délai produisent des messages courts et distincts.
+
+L’exécutable et chaque argument occupent une entrée distincte. `PHP_BINARY` convient ici parce que le parent est explicitement un script CLI. Dans une application web, je configure et vérifie séparément un exécutable PHP CLI. Un tableau d’arguments ne remplace pas leur validation et ne limite pas ce que le programme choisi peut faire.
+
+Cette démonstration produit une sortie courte et fixe. Un délai maximal ne limite pas le volume de sortie, et Symfony hérite par défaut de l’environnement du parent. Avant de changer de worker, je vérifie son volume de sortie, les secrets hérités et ses permissions. Les contrôles ci-dessous décrivent ce travail complémentaire.
 
 ## Utiliser PHP sans construire une commande
 
