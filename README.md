@@ -4,7 +4,7 @@ Minimal Hugo site for articles.pierrehenry.be, using the fantastic clean and [mi
 
 ## What This Repo Contains
 
-This repository holds the French-language articles Pierre-Henry Soria writes on a daily basis. I love writing: it is how I explain, test, and develop my ideas.
+This repository holds the French-language articles Pierre-Henry writes on a daily basis. I love writing: it is how I explain, test, and develop my ideas.
 
 The site publishes French articles with an emphasis on:
 
@@ -48,9 +48,9 @@ The importer keeps only French-ready markdown files with structured metadata, no
 
 ## Founder
 
-[![Pierre-Henry Soria](https://s.gravatar.com/avatar/a210fe61253c43c869d71eaed0e90149?s=200 "Pierre-Henry Soria - Software AI Engineer")](https://pierrehenry.dev)
+[![Pierre-Henry](https://s.gravatar.com/avatar/a210fe61253c43c869d71eaed0e90149?s=200 "Pierre-Henry - Software AI Engineer")](https://pierrehenry.dev)
 
-**Pierre-Henry Soria**
+**Pierre-Henry**
 
 Passionate software AI engineer building intelligent systems to solve real-world problems.
 

@@ -1,13 +1,13 @@
 +++
-title = "À propos de Pierre-Henry Soria"
-description = "Découvrez Pierre-Henry Soria, ingénieur produit passionné par la résolution de problèmes, les écosystèmes open source et l'écriture sur la technologie, le travail intentionnel et la conception d'une vie choisie."
+title = "À propos de Pierre-Henry"
+description = "Découvrez Pierre-Henry, ingénieur produit passionné par la résolution de problèmes, les écosystèmes open source et l'écriture sur la technologie, le travail intentionnel et la conception d'une vie choisie."
 menu = "main"
 weight = 3
 +++
 
-# Pierre-Henry Soria
+# Pierre-Henry
 
-{{< figure src="/images/pierre-henry-soria.jpg" alt="Pierre-Henry Soria jouant d'un petit clavier près d'une fenêtre" title="Pierre-Henry Soria" caption="Pierre-Henry Soria chez lui, prenant du temps pour la musique et la réflexion." >}}
+{{< figure src="/images/pierre-henry.jpg" alt="Pierre-Henry jouant d'un petit clavier près d'une fenêtre" title="Pierre-Henry" caption="Pierre-Henry chez lui, prenant du temps pour la musique et la réflexion." >}}
 
 Je suis un ingénieur produit passionné par la résolution de problèmes, avec un fort intérêt pour les écosystèmes open source et la science des données. J'aime concevoir et livrer des logiciels qui transforment des idées utiles en produits clairs et fiables.
 
@@ -30,11 +30,11 @@ Le Roquefort présenté ci-dessous fait bien partie des fromages que je mange et
 {{< pleasures-gallery
   label="Mes petits plaisirs autour du Roquefort, du café et du chocolat noir"
   src1="/images/about/roquefort-pierre-henry.webp"
-  alt1="Morceaux de Roquefort photographiés par Pierre-Henry Soria"
+  alt1="Morceaux de Roquefort photographiés par Pierre-Henry"
   title1="Le Roquefort que j'apprécie"
   caption1="Un morceau de Roquefort que j'ai dégusté et photographié"
   src2="/images/about/cafe-chocolat-pierre-henry.webp"
-  alt2="Pierre-Henry Soria tenant une tasse de café devant une part de chocolat"
+  alt2="Pierre-Henry tenant une tasse de café devant une part de chocolat"
   title2="Café et chocolat noir"
   caption2="Une pause autour d'un café et de chocolat noir"
   src3="/images/about/ristretto-pierre-henry.webp"
