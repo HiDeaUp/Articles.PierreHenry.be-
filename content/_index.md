@@ -4,10 +4,10 @@ menu = "main"
 weight = 1
 +++
 
-# Articles sur la technologie, l'effet de levier et le travail intentionnel
+# Génie logiciel, intelligence artificielle et entrepreneuriat
 
-Ce site rassemble les articles que Pierre-Henry écrit chaque jour en français sur le génie logiciel, l'intelligence artificielle, le nomadisme numérique, l'argent, la gestion du temps, la productivité et l'entrepreneuriat.
+Je suis Pierre-Henry, ingénieur logiciel senior et consultant en intelligence artificielle, basé en Nouvelle-Zélande. Je partage ici mes expériences et réflexions sur le génie logiciel, l'architecture logicielle, l'open source, l'entrepreneuriat, le nomadisme numérique, l'argent et la productivité.
 
-J'aime écrire pour expliquer, tester et développer mes idées. Les articles sont normalisés pour Hugo afin de rester clairs, cohérents et agréables à parcourir.
+J'aime écrire pour expliquer, tester et développer mes idées. Je m'intéresse aussi à la nature, à la santé et aux façons de créer des produits utiles.
 
-[Parcourir les articles](/blog/).
+[Parcourir les articles](/blog/) · [À propos de moi](/about/) · [Expérience professionnelle et projets](https://www.pierrehenry.be/).
