@@ -1,6 +1,6 @@
 +++
 title = "À propos de Pierre-Henry"
-description = "Découvrez Pierre-Henry, ingénieur produit passionné par la résolution de problèmes, les écosystèmes open source et l'écriture sur la technologie, le travail intentionnel et la conception d'une vie choisie."
+description = "Pierre-Henry, ingénieur logiciel senior, consultant IA et auteur en Nouvelle-Zélande. Découvrez son expérience en HealthTech, architecture logicielle et open source."
 menu = "main"
 weight = 3
 +++
@@ -9,7 +9,17 @@ weight = 3
 
 {{< figure src="/images/pierre-henry.jpg" alt="Pierre-Henry jouant d'un petit clavier près d'une fenêtre" title="Pierre-Henry" caption="Pierre-Henry chez lui, prenant du temps pour la musique et la réflexion." >}}
 
-Je suis un ingénieur produit passionné par la résolution de problèmes, avec un fort intérêt pour les écosystèmes open source et la science des données. J'aime concevoir et livrer des logiciels qui transforment des idées utiles en produits clairs et fiables.
+Je suis ingénieur logiciel senior et consultant en intelligence artificielle, basé en Nouvelle-Zélande. Je m'intéresse aux écosystèmes open source et à la science des données. J'aime concevoir et livrer des logiciels qui transforment des idées utiles en produits clairs et fiables.
+
+## Mon expérience professionnelle
+
+J'ai plus de dix ans d'expérience dans le développement de produits logiciels, notamment dans la santé numérique (HealthTech), les technologies alimentaires, les services financiers et les logiciels SaaS. Mon travail couvre l'architecture logicielle, le développement full-stack, les applications mobiles, les intégrations d'API et l'intelligence artificielle appliquée.
+
+J'ai notamment travaillé sur des produits chez FIG Health, Updoc, ANZ et Zambrero. Je suis aussi le créateur de pH7Builder, un projet open source que je développe depuis de nombreuses années.
+
+Je souhaite contribuer à des projets utiles, en particulier dans la santé, la recherche appliquée et les technologies au service de l'environnement. Je suis ouvert aux collaborations en ingénierie logicielle, en conseil et en direction technique, en Nouvelle-Zélande ou à distance.
+
+[Découvrir mon expérience, mes projets et mes services](https://www.pierrehenry.be/) · [Me contacter sur LinkedIn](https://www.linkedin.com/in/ph7enry/).
 
 ## Ma manière de travailler
 

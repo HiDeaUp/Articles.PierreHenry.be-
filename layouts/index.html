@@ -6,8 +6,8 @@
   {{ $priorityPosts := where $allPosts "Params.priority" true }}
 
   {{ if gt (len $priorityPosts) 0 }}
-  <h2>Priority Reads</h2>
-  <p>Start here for the topics with the strongest emphasis across the archive: tech, nomad work, money, wealth, self-transcendence, time management, tasks, productivity, time blocking, and entrepreneurship.</p>
+  <h2>À lire en priorité</h2>
+  <p>Une sélection d'articles sur la technologie, le travail indépendant, les finances personnelles, la gestion du temps et l'entrepreneuriat.</p>
   <ul class="blog-posts">
     {{ range first 18 ($priorityPosts.ByDate.Reverse) }}
     <li>
@@ -24,16 +24,17 @@
   </ul>
   {{ end }}
 
-  <h2>Explore by Topic</h2>
+  <h2>Explorer par thème</h2>
   <p>
+    {{ $labels := dict "tech" "Technologie" "nomad" "Nomadisme numérique" "money" "Argent" "wealth" "Patrimoine" "self-transcendence" "Dépassement de soi" "time management" "Gestion du temps" "tasks" "Organisation" "productivity" "Productivité" "time blocking" "Planification du temps" "entrepreneurship" "Entrepreneuriat" }}
     {{ range $topic := slice "tech" "nomad" "money" "wealth" "self-transcendence" "time management" "tasks" "productivity" "time blocking" "entrepreneurship" }}
     {{ with $.Site.GetPage (printf "/tags/%s" ($topic | urlize)) }}
-    <a href="{{ .RelPermalink }}">#{{ $topic }}</a>&nbsp;
+    <a href="{{ .RelPermalink }}">{{ index $labels $topic }}</a>&nbsp;
     {{ end }}
     {{ end }}
   </p>
 
-  <h2>Latest Articles</h2>
+  <h2>Derniers articles</h2>
   <ul class="blog-posts">
     {{ range first 24 ($allPosts.ByDate.Reverse) }}
     <li>
@@ -47,7 +48,7 @@
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
     </li>
     {{ else }}
-    <li>No articles imported yet.</li>
+    <li>Aucun article pour le moment.</li>
     {{ end }}
   </ul>
 </content>

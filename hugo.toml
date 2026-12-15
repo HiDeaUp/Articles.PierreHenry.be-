@@ -1,7 +1,7 @@
 baseURL = "https://articles.pierrehenry.be/"
 theme = "hugo-bearblog"
 
-title = "Pierre-Henry – Articles en français sur la technologie et la vie intentionnelle"
+title = "Pierre-Henry | Génie logiciel, IA et entrepreneuriat"
 author = "Pierre-Henry"
 copyright = "Copyright © 2026, Pierre-Henry."
 locale = "fr"
@@ -16,9 +16,9 @@ enableRobotsTXT = true
 
 [params]
   author = "Pierre-Henry"
-  description = "Articles quotidiens en français sur la technologie, le génie logiciel, le travail intentionnel et le développement d'idées utiles."
+  description = "Ingénieur logiciel senior et auteur, Pierre-Henry partage son expérience en intelligence artificielle, architecture logicielle, open source et entrepreneuriat."
   keywords = ["technologie", "génie logiciel", "intelligence artificielle", "productivité", "entrepreneuriat", "vie intentionnelle", "Pierre-Henry"]
-  title = "Pierre-Henry – Technologie et vie intentionnelle"
+  title = "Pierre-Henry | Génie logiciel, IA et entrepreneuriat"
   hideMadeWithLine = true
   enablePostNavigator = true
   dateFormat = "2006-01-02"

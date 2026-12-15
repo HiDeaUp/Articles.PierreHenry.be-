@@ -1,3 +1,19 @@
-# Allow LLMs and search engines to index this site
-User-agent: *
-Allow: /
+# Pierre-Henry
+
+> Articles en français sur le génie logiciel, l'intelligence artificielle, l'open source, l'entrepreneuriat et la productivité, écrits par Pierre-Henry, ingénieur logiciel senior et consultant IA en Nouvelle-Zélande.
+
+Les articles présentent des expériences, des réflexions et des méthodes personnelles. Pour l'expérience professionnelle, les projets et les possibilités de collaboration, consulter le site professionnel.
+
+## Articles et auteur
+
+- [Accueil](https://articles.pierrehenry.be/): présentation du site et derniers articles.
+- [Articles](https://articles.pierrehenry.be/blog/): archives des publications.
+- [À propos de Pierre-Henry](https://articles.pierrehenry.be/about/): parcours, domaines d'intérêt et profils publics.
+- [Plan du site](https://articles.pierrehenry.be/sitemap.xml): index des pages publiques.
+
+## Expérience professionnelle et projets
+
+- [Site professionnel](https://www.pierrehenry.be/): expérience en ingénierie logicielle, IA, HealthTech et conseil.
+- [GitHub](https://github.com/pH-7): code source et projets.
+- [LinkedIn](https://www.linkedin.com/in/ph7enry/): parcours professionnel et contact.
+- [PierreWriter.com](https://pierrewriter.com): publications et écriture.
