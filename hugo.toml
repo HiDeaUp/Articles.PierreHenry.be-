@@ -37,8 +37,14 @@ enableRobotsTXT = true
   companionName = "Articles en anglais"
   companionURL = "https://blog.pierrehenry.be/"
   blogLabel = "Articles"
+  aboutLabel = "À propos de Pierre-Henry"
+  aboutURL = "about/"
   discoveryPurpose = "Articles et réflexions personnelles de Pierre-Henry Soria, ingénieur logiciel."
   discoveryTopics = "Les sujets incluent le génie logiciel, l'intelligence artificielle, l'open source, l'entrepreneuriat, la productivité, l'argent et le nomadisme numérique."
+
+[[module.imports]]
+  path = "github.com/pH-7/hugo-seo-discovery"
+  version = "v0.2.0"
 
 [outputFormats.LLMS]
   mediaType = "text/plain"

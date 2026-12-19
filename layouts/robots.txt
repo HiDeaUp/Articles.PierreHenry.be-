@@ -1,5 +1,0 @@
-# Public content is open to legitimate search crawlers.
-User-agent: *
-Allow: /
-
-Sitemap: {{ "sitemap.xml" | absURL }}
