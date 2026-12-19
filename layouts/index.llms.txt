@@ -1,0 +1,25 @@
+# {{ .Site.Title }}
+
+> {{ .Site.Params.ph7SEO.discoveryPurpose | default .Site.Params.description }}
+
+{{- if eq .Site.Language.Lang "fr" }}
+Auteur : [{{ .Site.Params.ph7SEO.authorName | default .Site.Params.author }}]({{ .Site.Params.ph7SEO.authorURL | default .Site.BaseURL }})
+Site : {{ .Site.BaseURL }}
+{{ with .Site.Params.ph7SEO.companionName }}{{ . }} : {{ $.Site.Params.ph7SEO.companionURL }}{{ end }}
+Plan du site : {{ "sitemap.xml" | absLangURL }}
+Flux RSS : {{ "index.xml" | absLangURL }}
+
+## Articles récents
+{{ else }}
+Author: [{{ .Site.Params.ph7SEO.authorName | default .Site.Params.author }}]({{ .Site.Params.ph7SEO.authorURL | default .Site.BaseURL }})
+Website: {{ .Site.BaseURL }}
+{{ with .Site.Params.ph7SEO.companionName }}{{ . }}: {{ $.Site.Params.ph7SEO.companionURL }}{{ end }}
+Sitemap: {{ "sitemap.xml" | absLangURL }}
+RSS: {{ "index.xml" | absLangURL }}
+
+## Recent articles
+{{ end }}
+
+{{ range first 50 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . | plainify | htmlUnescape | strings.TrimSpace }}{{ end }}
+{{ end }}

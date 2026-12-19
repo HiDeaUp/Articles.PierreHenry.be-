@@ -1,0 +1,11 @@
+{{- $isArticle := and .IsPage (eq .Section "blog") -}}
+{{- if $isArticle -}}
+  {{- $related := (where .Site.RegularPages "Section" "blog").Related . | first 3 -}}
+  {{- with $related -}}
+    {{- $heading := "Related articles" -}}
+    {{- if eq $.Site.Language.Lang "fr" -}}{{- $heading = "Articles liés" -}}{{- end -}}
+<aside aria-label="{{ $heading }}"><h2>{{ $heading }}</h2><ul>
+  {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+</ul></aside>
+  {{- end -}}
+{{- end -}}
