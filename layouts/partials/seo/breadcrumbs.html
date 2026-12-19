@@ -1,4 +1,0 @@
-{{- if and .IsPage (eq .Section "blog") -}}
-  {{- $label := .Site.Params.ph7SEO.blogLabel | default (cond (eq .Site.Language.Lang "fr") "Articles" "Blog") -}}
-<nav aria-label="Breadcrumb"><small><a href="{{ .Site.Home.RelPermalink }}">{{ if eq .Site.Language.Lang "fr" }}Accueil{{ else }}Home{{ end }}</a> / <a href="{{ "blog/" | relLangURL }}">{{ $label }}</a> / <span aria-current="page">{{ .Title }}</span></small></nav>
-{{- end -}}
