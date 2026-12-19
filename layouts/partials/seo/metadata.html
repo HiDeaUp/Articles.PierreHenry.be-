@@ -1,0 +1,42 @@
+{{- $isArticle := and .IsPage (eq .Section "blog") -}}
+{{- $title := .Site.Title -}}
+{{- if not .IsHome -}}
+  {{- $title = printf "%s | %s" .Title (.Site.Params.ph7SEO.authorName | default (.Site.Params.ph7SEO.authorDisplayName | default .Site.Params.author)) -}}
+{{- end -}}
+{{- $description := .Description -}}
+{{- if and (not $description) .IsPage -}}
+  {{- $description = .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 180 -}}
+{{- end -}}
+{{- $description = $description | default .Site.Params.description | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- $articleImage := "" -}}
+{{- $articleImageAlt := "" -}}
+{{- if $isArticle -}}
+  {{- with findRESubmatch `<img[^>]*src="([^"]+)"[^>]*alt="([^"]*)"` .Content 1 -}}
+    {{- $imageMatch := index . 0 -}}
+    {{- $articleImage = index $imageMatch 1 | htmlUnescape | absURL -}}
+    {{- $articleImageAlt = index $imageMatch 2 | htmlUnescape -}}
+  {{- end -}}
+{{- end -}}
+{{- $socialImage := $articleImage -}}
+{{- if not $socialImage -}}
+  {{- $socialImage = (.Site.Params.ph7SEO.socialImage | default "og-image.png") | absURL -}}
+{{- end -}}
+{{- $socialImageAlt := $articleImageAlt -}}
+{{- if not $socialImageAlt -}}
+  {{- $socialImageAlt = .Site.Params.ph7SEO.socialImageAlt | default .Title -}}
+{{- end -}}
+{{- $imageURL := strings.ToLower $socialImage -}}
+{{- $socialImageType := "" -}}
+{{- if not $articleImage -}}
+  {{- if strings.HasSuffix $imageURL ".png" -}}{{- $socialImageType = "image/png" -}}{{- end -}}
+  {{- if strings.HasSuffix $imageURL ".jpg" -}}{{- $socialImageType = "image/jpeg" -}}{{- end -}}
+  {{- if strings.HasSuffix $imageURL ".jpeg" -}}{{- $socialImageType = "image/jpeg" -}}{{- end -}}
+  {{- if strings.HasSuffix $imageURL ".webp" -}}{{- $socialImageType = "image/webp" -}}{{- end -}}
+{{- else if or (strings.Contains $imageURL ".jpg") (strings.Contains $imageURL "fm=jpg") (strings.Contains $imageURL ".jpeg") (strings.Contains $imageURL "fm=jpeg") -}}
+  {{- $socialImageType = "image/jpeg" -}}
+{{- else if or (strings.Contains $imageURL ".png") (strings.Contains $imageURL "fm=png") -}}
+  {{- $socialImageType = "image/png" -}}
+{{- else if or (strings.Contains $imageURL ".webp") (strings.Contains $imageURL "fm=webp") -}}
+  {{- $socialImageType = "image/webp" -}}
+{{- end -}}
+{{- return (dict "isArticle" $isArticle "title" $title "description" $description "articleImage" $articleImage "socialImage" $socialImage "socialImageAlt" $socialImageAlt "socialImageType" $socialImageType "socialImageIsFallback" (not $articleImage)) -}}

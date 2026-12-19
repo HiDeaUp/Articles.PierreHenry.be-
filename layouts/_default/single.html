@@ -1,29 +1,24 @@
 {{ define "main" }}
-{{ if eq .Type "blog" }}{{ if not .Params.menu }}
+{{ $isArticle := and .IsPage (eq .Section "blog") }}
+{{ if $isArticle }}<article>{{ partial "seo/breadcrumbs.html" . }}{{ end }}
+{{ if $isArticle }}{{ if not .Params.menu }}
 <h1>{{ .Title }}</h1>
 <p>
-  <i>
-    <time datetime='{{ .Date.Format "2006-01-02" }}'>
-      {{ .Date.Format (default "02 Jan, 2006" .Site.Params.dateFormat) }}
-    </time>
-  </i>
+  <i><time datetime="{{ .PublishDate.Format "2006-01-02T15:04:05Z07:00" }}">{{ .PublishDate.Format (default "02 Jan, 2006" .Site.Params.dateFormat) }}</time></i>
+  {{ if and (not .Lastmod.IsZero) (.Lastmod.After .PublishDate) }}· Mis à jour le <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Lastmod.Format .Site.Params.dateFormat }}</time>{{ end }}
 </p>
+{{ partial "seo/author.html" . }}
 {{ end }}{{ end }}
-<content>
-  {{ .Content }}
-</content>
-
-{{ if eq .Type "blog" }}
-{{- partial "post_signoff.html" . -}}
+<div class="article-content">{{ .Content }}</div>
+{{ if $isArticle }}
+{{ partial "post_signoff.html" . }}
+{{ partial "seo/related.html" . }}
 {{ end }}
-
-{{ if eq .Type "blog" }}{{ if (.Param "enablePostNavigator")}}
-{{- partial "post_navigator.html" . -}}
-{{ end }}{{ end }}
-
-<p>
-  {{ range (.GetTerms "tags") }}
-  <a href="{{ .Permalink }}">#{{ .LinkTitle }}</a>
-  {{ end }}
-</p>
+{{ if and $isArticle (.Param "enablePostNavigator") }}{{ partial "post_navigator.html" . }}{{ end }}
+{{ if $isArticle }}
+<p>{{ range (.GetTerms "tags") }}<a href="{{ .Permalink }}">#{{ .LinkTitle }}</a> {{ end }}</p>
+</article>
+{{ else }}
+<p>{{ range (.GetTerms "tags") }}<a href="{{ .Permalink }}">#{{ .LinkTitle }}</a> {{ end }}</p>
+{{ end }}
 {{ end }}

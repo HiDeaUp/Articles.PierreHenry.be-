@@ -1,0 +1,8 @@
+{{- $config := .Site.Params.ph7SEO -}}
+{{- $name := $config.authorName | default .Site.Params.author -}}
+{{- $url := $config.authorURL | default .Site.BaseURL -}}
+{{- if eq .Site.Language.Lang "fr" -}}
+<p class="article-author">Écrit par <a rel="author" href="{{ $url }}">{{ $name }}</a></p>
+{{- else -}}
+<p class="article-author">By <a rel="author" href="{{ $url }}">{{ $name }}</a></p>
+{{- end -}}

@@ -23,6 +23,43 @@ enableRobotsTXT = true
   enablePostNavigator = true
   dateFormat = "2006-01-02"
 
+[params.ph7SEO]
+  authorName = "Pierre-Henry Soria"
+  authorDisplayName = "Pierre-Henry"
+  authorURL = "https://pierrehenry.dev"
+  authorProfiles = ["https://github.com/pH-7", "https://www.linkedin.com/in/ph7enry/"]
+  socialImage = "og-image.png"
+  socialImageAlt = "Pierre-Henry chez lui, jouant d'un petit clavier."
+  socialImageWidth = 1200
+  socialImageHeight = 630
+  socialLocale = "fr_FR"
+  twitterHandle = "@phenrysay"
+  companionName = "Articles en anglais"
+  companionURL = "https://blog.pierrehenry.be/"
+  blogLabel = "Articles"
+  discoveryPurpose = "Articles et réflexions personnelles de Pierre-Henry Soria, ingénieur logiciel."
+  discoveryTopics = "Les sujets incluent le génie logiciel, l'intelligence artificielle, l'open source, l'entrepreneuriat, la productivité, l'argent et le nomadisme numérique."
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "LLMS"]
+
+[services.rss]
+  limit = 50
+
+[related]
+  includeNewer = true
+  threshold = 80
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+
 [markup]
   [markup.highlight]
     style = "friendly"
