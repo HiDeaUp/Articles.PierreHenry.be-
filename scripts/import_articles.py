@@ -243,11 +243,19 @@ def looks_french(path: Path, metadata: dict[str, str], body: str) -> bool:
     return True
 
 
+# Keep typographic apostrophe variants on the same Hugo taxonomy page.
+TAG_ALIASES = {
+    "état d’esprit": "état d'esprit",
+    "passer à l’action": "passer à l'action",
+}
+
+
 def split_tags(raw_tags: str) -> list[str]:
     tags = [tag.strip().lower() for tag in raw_tags.split(",") if tag.strip()]
     seen: set[str] = set()
     unique_tags: list[str] = []
     for tag in tags:
+        tag = TAG_ALIASES.get(tag, tag)
         if tag not in seen:
             unique_tags.append(tag)
             seen.add(tag)
