@@ -15,11 +15,13 @@ Je suis ingénieur logiciel senior et consultant en intelligence artificielle, b
 
 J'ai plus de dix ans d'expérience dans le développement de produits logiciels, notamment dans la santé numérique (HealthTech), les technologies alimentaires, les services financiers et les logiciels SaaS. Mon travail couvre l'architecture logicielle, le développement full-stack, les applications mobiles, les intégrations d'API et l'intelligence artificielle appliquée.
 
-J'ai notamment travaillé sur des produits chez FIG Health, Updoc, ANZ et Zambrero. Je suis aussi le créateur de pH7Builder, un projet open source que je développe depuis de nombreuses années.
+J'ai notamment travaillé sur des produits chez FIG Health, Updoc, ANZ et Zambrero. Je suis aussi le créateur de [pH7Builder](https://github.com/pH7Software/pH7-Social-Dating-CMS), un projet open source que je développe depuis de nombreuses années.
 
 Je souhaite contribuer à des projets utiles, en particulier dans la santé, la recherche appliquée et les technologies au service de l'environnement. Je suis ouvert aux collaborations en ingénierie logicielle, en conseil et en direction technique, en Nouvelle-Zélande ou à distance.
 
 [Découvrir mon expérience, mes projets et mes services](https://www.pierrehenry.be/) · [Me contacter sur LinkedIn](https://www.linkedin.com/in/ph7enry/).
+
+Pour découvrir mon travail sur les systèmes d'IA en production et les logiciels de santé, je présente aussi mes [projets d'intelligence artificielle](https://www.pierrehenry.be/ai-engineer.html) et mon [expérience en HealthTech](https://www.pierrehenry.be/healthtech-ai-product-engineer.html), avec des exemples de réalisations. Mes [articles techniques en anglais](https://blog.pierrehenry.be/) complètent ces publications.
 
 ## Ma manière de travailler
 
