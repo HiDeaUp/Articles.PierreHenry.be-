@@ -24,10 +24,10 @@ enableRobotsTXT = true
   dateFormat = "2006-01-02"
 
 [params.ph7SEO]
-  authorName = "Pierre-Henry Soria"
+  authorName = "Pierre-Henry"
   authorDisplayName = "Pierre-Henry"
   authorURL = "https://pierrehenry.dev"
-  authorProfiles = ["https://github.com/pH-7", "https://www.linkedin.com/in/ph7enry/"]
+  authorProfiles = ["https://www.pierrehenry.be/profile", "https://github.com/pH-7", "https://www.linkedin.com/in/ph7enry/"]
   socialImage = "og-image.png"
   socialImageAlt = "Pierre-Henry chez lui, jouant d'un petit clavier."
   socialImageWidth = 1200
@@ -39,7 +39,7 @@ enableRobotsTXT = true
   blogLabel = "Articles"
   aboutLabel = "À propos de Pierre-Henry"
   aboutURL = "about/"
-  discoveryPurpose = "Articles et réflexions personnelles de Pierre-Henry Soria, ingénieur logiciel."
+  discoveryPurpose = "Articles et réflexions de Pierre-Henry, ingénieur logiciel senior et consultant en intelligence artificielle en Nouvelle-Zélande."
   discoveryTopics = "Les sujets incluent le génie logiciel, l'intelligence artificielle, l'open source, l'entrepreneuriat, la productivité, l'argent et le nomadisme numérique."
 
 [[module.imports]]
