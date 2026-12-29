@@ -49,6 +49,8 @@ Aujourd’hui, par exemple, je suis un peu malade, il pleut, et je n’ai pas en
 
 La tentation de retourner « juste cinq minutes » sur l’ordinateur est forte. Mais on sait tous que ce n’est jamais cinq minutes. Si tu cèdes, tu n’auras jamais de vraie coupure. Le lendemain, tu risques d’avoir encore plus de sollicitations, et tu entres dans une spirale sans fin.
 
+Quand je suis en plein débogage, « J’y reviendrai demain » est un peu vague à mon goût. J’aime mieux laisser une question à mon futur moi. « Est-ce que le test passe si les deux utilisateurs ont chacun leur propre connexion à la base de données ? » Là, je sais par quoi commencer demain. Je t’explique [comment je décide si un test au rouge peut attendre](/blog/quand-arreter-de-travailler-pipeline-rouge/).
+
 Il faut accepter que tout ne sera pas toujours parfait. Certains jours, tu n’auras pas tout fait, tu seras malade ou moins performant. C’est normal. L’essentiel, c’est de préserver ton équilibre et de te rappeler que ta vie est précieuse.
 
 {{< figure src="https://images.unsplash.com/photo-1758273239900-2f0e2e051027?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w2NjcyMjF8MHwxfHNlYXJjaHw0fHx0ZWElMjBtdWclMjBjb3p5JTIwaG9tZSUyMHdpbmRvd3xlbnwwfDB8fHwxNzg1NDU1OTQ1fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Prendre le temps de savourer la pause" title="Créer un sas de décompression pour mieux couper après le travail" caption="Prendre le temps de savourer la pause - Photo de [Vitaly Gariev](https://unsplash.com/@silverkblack)" >}}
