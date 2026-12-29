@@ -9,6 +9,7 @@ import unicodedata
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 
 DEFAULT_SOURCE = Path.home() / "Code" / "youtube-to-medium-blog-posts-automation" / "articles"
@@ -514,12 +515,53 @@ def ensure_clean_target(target: Path) -> None:
         child.unlink()
 
 
+def source_keys(youtube_url: str, medium_url: str) -> set[str]:
+    """Keep a revised title from creating a second post for the same source."""
+    keys = set()
+    youtube = urlsplit(youtube_url)
+    if youtube.hostname in {"youtube.com", "www.youtube.com", "m.youtube.com"}:
+        video = parse_qs(youtube.query).get("v", [""])[0]
+        if youtube.path.startswith(("/shorts/", "/embed/")):
+            video = youtube.path.split("/")[2]
+    elif youtube.hostname == "youtu.be":
+        video = youtube.path.strip("/")
+    else:
+        video = ""
+    if re.fullmatch(r"[A-Za-z0-9_-]{11}", video):
+        keys.add("youtube:" + video)
+
+    medium = urlsplit(medium_url)
+    if medium.hostname == "medium.com" or (medium.hostname or "").endswith(".medium.com"):
+        match = re.search(r"(?:/|-)([a-f0-9]{12})(?:/edit)?/?$", medium.path)
+        if match:
+            keys.add("medium:" + match.group(1))
+    return keys
+
+
+def existing_sources(target: Path) -> set[str]:
+    keys = set()
+    for post in target.rglob("*.md"):
+        with post.open(encoding="utf-8") as stream:
+            if stream.readline().strip() != "+++":
+                continue
+            urls = {}
+            for line in stream:
+                if line.strip() == "+++":
+                    break
+                key, _, value = line.partition("=")
+                if key.strip() in {"source_youtube", "source_medium"}:
+                    urls[key.strip()] = value.strip().strip("\"'")
+            keys.update(source_keys(urls.get("source_youtube", ""), urls.get("source_medium", "")))
+    return keys
+
+
 def import_articles(source: Path, target: Path, clean: bool, only_new: bool, include_slugs: set[str]) -> None:
     if clean:
         ensure_clean_target(target)
     else:
         target.mkdir(parents=True, exist_ok=True)
 
+    seen_sources = existing_sources(target) if only_new else set()
     imported = 0
     skipped = 0
     skipped_existing = 0
@@ -554,7 +596,10 @@ def import_articles(source: Path, target: Path, clean: bool, only_new: bool, inc
         tags = split_tags(metadata.get("tags", ""))
         normalized_body = normalize_body(body, title)
         destination = target / f"{article_slug}.md"
-        if only_new and destination.exists():
+        sources = set()
+        if only_new:
+            sources = source_keys(metadata.get("youtube_url", ""), metadata.get("medium_url", ""))
+        if only_new and (destination.exists() or sources & seen_sources):
             skipped_existing += 1
             continue
 
@@ -577,6 +622,8 @@ def import_articles(source: Path, target: Path, clean: bool, only_new: bool, inc
             skipped_existing += 1
             continue
         destination.write_text(f"{front_matter}\n\n{cleaned_body}", encoding="utf-8")
+        if only_new:
+            seen_sources.update(sources)
 
         imported += 1
         if priority_topics:

@@ -27,8 +27,10 @@ brew install hugo
 Import the French articles into the Hugo content folder:
 
 ```bash
-python3 scripts/import_articles.py --clean
+python3 scripts/import_articles.py --only-new --include-slug 'reviewed-slug'
 ```
+
+Pour ajouter un article relu, remplace `reviewed-slug` par le slug du titre optimisé dans l’archive. Avec `--only-new`, un article déjà importé depuis la même vidéo YouTube ou la même publication Medium est ignoré, même si son titre a changé. Vérifie aussi les sujets proches avant publication. Réserve `--clean` à la reconstruction complète de la collection.
 
 Run the site locally:
 
