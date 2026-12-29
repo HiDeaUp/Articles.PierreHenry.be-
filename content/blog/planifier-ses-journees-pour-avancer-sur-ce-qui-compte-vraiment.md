@@ -45,6 +45,8 @@ Jour après jour, l’application progresse, gagne en fonctionnalités, prend fo
 
 ## Intégrer l’action dans ta routine
 
+Si je note « faire une vidéo » dans mon agenda, je peux passer la soirée à chercher un titre alors que j’ai déjà installé le micro. Je préfère préciser ce que je vais faire tant que le micro est là. [Voilà comment je sépare le tournage du montage](/blog/journee-thematique-tournage-montage/) quand je n’ai que deux soirées de libres.
+
 La clé, c’est d’intégrer ces actions à ta routine. Pour moi, travailler sur mon application est devenu aussi naturel que me brosser les dents : c’est ancré à 100 % dans mon quotidien. Plus besoin de me motiver, c’est simplement ce que je fais.
 
 À toi d’identifier ce qui te tient à cœur et de l’inscrire dans ta propre routine. Peu importe l’objectif : apprendre, écrire, faire du sport, développer un projet. L’important, c’est la régularité.
