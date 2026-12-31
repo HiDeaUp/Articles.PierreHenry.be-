@@ -18,7 +18,7 @@ Cette liste montrait ce que le logiciel savait faire. Avec le recul, elle ne dis
 
 pH7CMS, aujourd’hui nommé [pH7Builder](https://github.com/pH7Software/pH7-Social-Dating-CMS), est un projet open source en PHP destiné aux services de rencontre et aux communautés en ligne. Le construire m’a obligé à penser au-delà d’une page web ou d’une fonctionnalité isolée.
 
-{{< figure src="/images/blog/ph7cms/ph7cms-2014-interface.webp" alt="Interface d’inscription de pH7CMS en 2014" title="Interface de pH7CMS en 2014" caption="Une interface de pH7CMS publiée avec mon article original en 2014. Le design a vieilli, mais il documente une étape réelle du projet." >}}
+{{< figure src="/images/blog/voutes-en-pierre.webp" alt="Des arcs en pierre et en briques au-dessus des fenêtres d’une église." title="Si je touche à cette brique, qu’est-ce qui repose dessus ?" caption="Si je touche à cette brique, qu’est-ce qui repose dessus ? – Photo de Pierre-Henry" >}}
 
 ## Une plateforme est un ensemble de systèmes
 
