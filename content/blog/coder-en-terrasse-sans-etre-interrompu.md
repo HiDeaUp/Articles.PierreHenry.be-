@@ -21,7 +21,7 @@ J’aime bien qu’il y ait du monde. Et ce qui me plaît énormément ici, c’
 
 Toi, tu passes à côté de moi, tu continues ton chemin et moi, je continue à programmer. Ça nous arrange très bien tous les deux, d’ailleurs !
 
-{{< figure src="/images/blog/coder-en-terrasse-sans-etre-interrompu.webp" alt="Des tables et des chaises en terrasse bordent une ruelle pavée de briques." title="De ma table, je vois les gens passer" caption="De ma table, je vois les gens passer – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/tables-en-terrasse.webp" alt="Des tables et des chaises blanches devant les vitrines d’une ruelle pavée." title="De ma table, je vois les gens passer" caption="De ma table, je vois les gens passer – Photo de Pierre-Henry" >}}
 
 Maintenant, imagine un peu que je te connaisse. Ah, tiens, salut, comment vas-tu ? Qu’est-ce que tu deviens ? Ça fait longtemps qu’on ne s’est plus vus ! Assieds-toi, tu prends quelque chose ?
 

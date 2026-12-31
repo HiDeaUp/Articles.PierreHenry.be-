@@ -35,7 +35,7 @@ Si tu me dis que tu aimerais pouvoir commander ton petit déjeuner dans cette la
 
 Dans mon cas, je me suis quand même un peu compliqué la vie avec mon flat white au lait d’avoine. J’aurais pu prendre un espresso !
 
-{{< figure src="/images/blog/flat-white-premiere-tache-du-matin.webp" alt="Une tasse noire sur sa soucoupe, posée sur une table en bois près de la vitre." title="Mon petit plaisir après la première tâche" caption="Mon petit plaisir après la première tâche – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/tasse-du-matin.webp" alt="Une tasse noire et sa soucoupe sur une table en bois, près de la vitre." title="Mon petit plaisir après la première tâche" caption="Mon petit plaisir après la première tâche – Photo de Pierre-Henry" >}}
 
 Et si tu veux pousser l’exercice un petit peu plus loin, imagine que la personne en face de toi te réponde qu’elle n’a plus de lait d’avoine. Tu lui dis quoi ?
 

@@ -23,7 +23,7 @@ Seulement, le sucre qui m’intéressait se trouvait dans un fichier CSV. Et si 
 
 À l’époque, je développais **Lifyzer**, une application qui te permettait de scanner un produit alimentaire. Du côté de St Stephen’s Green, il y avait un Starbucks ouvert vingt-quatre heures sur vingt-quatre. Qu’est-ce que j’ai pu passer comme temps dans ce café ! Il a fermé depuis. Le code, lui, est toujours là. Et tu peux aller fouiner dedans tant que tu veux, je l’ai mis en open source.
 
-{{< figure src="/images/blog/lifyzer-parseur-php-sucre-pour-cent-grammes.webp" alt="Deux morceaux de fromage et un couteau sur une assiette, au milieu de la table." title="Tu en as pris combien, de fromage ?" caption="Tu en as pris combien, de fromage ? – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/fromage-dans-assiette.webp" alt="Deux morceaux de fromage et un couteau sur une assiette blanche." title="Et ce petit morceau de fromage, il pèse combien ?" caption="Et ce petit morceau de fromage, il pèse combien ? – Photo de Pierre-Henry" >}}
 
 ## Tu vois les deux morceaux de fromage ?
 
