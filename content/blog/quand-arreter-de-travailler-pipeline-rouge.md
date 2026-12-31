@@ -23,7 +23,7 @@ D’ailleurs, dans les cinq minutes, j’ai rarement compté le temps que va pre
 
 Tiens, je viens de les trouver, mes vingt minutes.
 
-{{< figure src="/images/blog/ordinateur-en-veille.webp" alt="Mon ordinateur verrouillé devant une fenêtre qui donne sur la baie." title="Mon ordinateur en veille devant la baie" caption="Mon ordinateur en veille devant la baie – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/fin-de-journee.webp" alt="Le soleil au ras de l’eau et une vague qui vient se briser sur les rochers." title="Dis, tu crois qu’il va m’attendre, lui, le temps que mon test passe au vert ?" caption="Dis, tu crois qu’il va m’attendre, lui, le temps que mon test passe au vert ? – Photo de Pierre-Henry" >}}
 
 ## J’attendais d’avoir fini
 

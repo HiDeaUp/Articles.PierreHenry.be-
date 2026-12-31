@@ -36,7 +36,7 @@ Tu sais ce qui m’intéresserait, moi, si j’étais assis à côté de toi ?
 
 Que tu me repasses les deux ou trois secondes juste avant.
 
-{{< figure src="/images/blog/deux-secondes-avant-la-replique.webp" alt="Une table en bois avec mon portable, l’écran noir, et une tasse avec une cuillère." title="Dis, j’ai déposé mon ordinateur. Tu veux bien me raconter la suite ?" caption="Dis, j’ai déposé mon ordinateur. Tu veux bien me raconter la suite ? – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/silence-au-bord-de-leau.webp" alt="Une pierre au bord d’un lac calme et des arbres sur la rive opposée." title="Si on était assis ici tous les deux, est-ce que ça te dérangerait que je reste deux secondes sans rien dire ?" caption="Si on était assis ici tous les deux, est-ce que ça te dérangerait que je reste deux secondes sans rien dire ? – Photo de Pierre-Henry" >}}
 
 ## Attends, je ne t’ai pas encore raconté la fin !
 

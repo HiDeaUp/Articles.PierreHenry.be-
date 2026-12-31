@@ -40,7 +40,7 @@ Rien que d’y repenser, ça me fait sourire. Tu m’aurais demandé, avant que 
 
 Et la voilà qui prend une importance phénoménale au beau milieu de l’enregistrement.
 
-{{< figure src="/images/blog/gaucher-souris-fourchette.webp" alt="Ma main tient un petit en-cas dans son emballage rose à côté de mon café et du clavier de mon portable." title="Une petite question avant de reprendre mon café. Où mettrais-tu la souris ?" caption="Une petite question avant de reprendre mon café. Où mettrais-tu la souris ? – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/deux-raisins.webp" alt="Deux grains de raisin vert dans une cuillère à côté de mon assiette." title="Tu vois bien la cuillère. Tu saurais me dire de quelle main je la tiens ?" caption="Tu vois bien la cuillère. Tu saurais me dire de quelle main je la tiens ? – Photo de Pierre-Henry" >}}
 
 ## Tu aurais pu très gentiment m’en donner une
 

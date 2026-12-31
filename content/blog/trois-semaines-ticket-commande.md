@@ -40,7 +40,7 @@ Tu vois, je peux très bien te dessiner tout ça sur une feuille de papier. Je p
 
 Par contre, si au moment où je trace une flèche entre deux de ces éléments tu m’arrêtes et tu me demandes comment je sais que ça se passe dans ce sens-là, eh bien là, on va éventuellement devoir reprendre un petit café ensemble.
 
-{{< figure src="/images/blog/trois-semaines-ticket-commande.webp" alt="Mon portable fermé sur une table en bois à côté d’un petit pot de bambous dans un café." title="Mon portable sur la table du café. Par où commencerais-tu pour retrouver la commande ?" caption="Mon portable sur la table du café. Par où commencerais-tu pour retrouver la commande ? – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/commande-a-table.webp" alt="Une assiette de frites garnies de fromage sur une table de restaurant." title="Bon, les frites sont arrivées. Tu me montres par où la commande est passée ?" caption="Bon, les frites sont arrivées. Tu me montres par où la commande est passée ? – Photo de Pierre-Henry" >}}
 
 ## Le nouveau va pouvoir demander au nouveau
 

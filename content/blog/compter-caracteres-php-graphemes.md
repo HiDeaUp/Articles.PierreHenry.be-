@@ -37,7 +37,7 @@ Tu te dis peut-être que j’ai oublié de mettre le *mb* devant *strlen*.
 
 Eh bien, figure-toi que j’avais justement pensé à le mettre ! Tu peux même aller voir au début du fichier, je vérifiais si la fonction était disponible.
 
-{{< figure src="/images/blog/compter-caracteres-php-graphemes.webp" alt="Pierre-Henry penché sur son ordinateur portable, les mains sur le clavier, au bureau." title="Deux fois le même mot" caption="À ton avis, lequel des deux va passer ? – Photo de la collection de Pierre-Henry" >}}
+{{< figure src="/images/blog/cafe-quatre-lettres.webp" alt="Un café dans une tasse en verre, avec de la mousse et une paille." title="Le mien est un peu long, je te l’accorde. Mais de là à me compter cinq caractères dans « café » !" caption="Le mien est un peu long, je te l’accorde. Mais de là à me compter cinq caractères dans « café » ! – Photo de Pierre-Henry" >}}
 
 Je te propose de faire un petit essai. Tu peux reprendre ces quelques lignes dans un fichier PHP. Si tu as les extensions **mbstring** et **intl**, tu peux faire le test complet.
 

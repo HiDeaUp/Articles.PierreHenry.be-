@@ -22,7 +22,7 @@ Peut-être que je serai en Argentine, au Costa Rica ou en Nouvelle-Zélande. Et 
 
 C’est quand même un peu spécial, tu ne trouves pas ?
 
-{{< figure src="/images/blog/telephone-gratuit-trois-ans-abonnement.webp" alt="Un téléphone à la main, près de la fenêtre, avec les arbres en arrière-plan." title="Le téléphone, je peux l’emporter avec moi. Et l’abonnement ?" caption="Le téléphone, je peux l’emporter avec moi. Et l’abonnement ? – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/route-sous-les-nuages.webp" alt="Une route de gravier rejoint les montagnes dans les nuages." title="Tu veux que je te dise où je serai dans trois ans ? Attends déjà que je voie où mène cette route !" caption="Tu veux que je te dise où je serai dans trois ans ? Attends déjà que je voie où mène cette route ! – Photo de Pierre-Henry" >}}
 
 Si tu me dis que ça fait des années que tu habites au même endroit, que tu t’y plais énormément et que cet abonnement t’arrange très bien, eh bien, tant mieux !
 

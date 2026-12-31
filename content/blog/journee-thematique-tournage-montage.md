@@ -31,7 +31,7 @@ Si, en me réécoutant, je remarque un passage à couper à 4 min 12, j’écr
 
 Ce que j’apprécie le plus, c’est de pouvoir enfin commencer la deuxième vidéo **avec le micro déjà réglé, le logiciel ouvert et l’exemple en tête**. C’est tout de même un peu bête de passer du temps à installer tout ça pour se dépêcher de faire autre chose une fois que c’est prêt.
 
-{{< figure src="/images/blog/journee-ecriture.webp" alt="Mon ordinateur ouvert sur une page de livre, à côté de la fenêtre et de ma lampe." title="Un créneau pour écrire, un autre pour enregistrer" caption="Un créneau pour écrire, un autre pour enregistrer – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/deux-soirees.webp" alt="Une bande de sable orangé devant la mer à la tombée du jour." title="Il me restait trois secondes à couper. Tu veux savoir ce que j’ai tourné ce soir ?" caption="Il me restait trois secondes à couper. Tu veux savoir ce que j’ai tourné ce soir ? – Photo de Pierre-Henry" >}}
 
 ## Et le mardi, je vais en faire quoi, de cette vidéo ?
 

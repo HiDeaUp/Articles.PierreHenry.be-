@@ -20,7 +20,7 @@ Enfin, un genre de fleuriste. Je n’y suis encore jamais allé, ça vient d’o
 
 Si tu me demandais, en bas de l’escalator, ce que j’ai vu en chemin, je crois bien que je commencerais par te parler du fleuriste. Alors qu’au départ, j’étais quand même bien parti pour te faire écouter les klaxons.
 
-{{< figure src="/images/blog/fleuriste-tram-balade-en-ville.webp" alt="Un tram vert et jaune passe devant les façades du centre de Melbourne." title="Ce tram que j’entends avant de le voir" caption="Ce tram que j’entends avant de le voir – Photo de Pierre-Henry" >}}
+{{< figure src="/images/blog/fleur-rouge.webp" alt="Une fleur rouge aux pétales découpés pend au milieu des feuilles." title="Je devais te faire écouter le tram. Et qu’est-ce que je suis occupé à te montrer ? Une fleur !" caption="Je devais te faire écouter le tram. Et qu’est-ce que je suis occupé à te montrer ? Une fleur ! – Photo de Pierre-Henry" >}}
 
 Et tu sais ce qui m’amuse ? Je peux très bien te dire que j’en ai un peu marre d’entendre les trams et, quand j’en vois passer un, avoir envie de m’arrêter pour le prendre en photo.
 
