@@ -52,7 +52,7 @@ The importer keeps only French-ready markdown files with structured metadata, no
 
 [![Pierre-Henry](https://s.gravatar.com/avatar/a210fe61253c43c869d71eaed0e90149?s=200 "Pierre-Henry - Software AI Engineer")](https://pierrehenry.dev)
 
-**[Pierre-Henry](https://pierrehenry.be)** A passionate software AI engineer building intelligent systems to solve real-world problems.
+**[Pierre-Henry](https://pierrehenry.be)**. A super passionate software AI engineer building intelligent systems to solve real-world problems.
 
 ☕️ Enjoying this project? [Buy me a coffee](https://ko-fi.com/phenry) to support more AI innovations!
 
