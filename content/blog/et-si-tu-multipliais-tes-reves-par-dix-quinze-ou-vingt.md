@@ -31,7 +31,13 @@ Chaque jour, demande-toi : « Qu’est-ce que je peux faire aujourd’hui, m
 
 La visualisation est un outil puissant. Pour chaque objectif, je crée des vision boards : images, photos, inspirations qui incarnent ce que je veux atteindre. Je les affiche partout : fond d’écran, téléphone, tablette. Je m’immerge dans mon rêve, je le vis mentalement avant même qu’il ne soit réalité.
 
-Par exemple, j’ai longtemps rêvé de vivre en Islande. J’ai fini par y habiter. Ce n’était pas un hasard : je baignais dans cette idée, je regardais des documentaires, je me projetais sans cesse. Pareil pour mon projet d’ouvrir un coffee shop. Je colle des photos de cafés, je pense à l’agencement, à la formation de barista, à la gestion de la clientèle, aux moyens de paiement, aux partenariats avec des applications de livraison… Je me lève et je m’endors avec ces idées. Elles deviennent une obsession positive.
+Par exemple, j’ai longtemps rêvé de vivre en Islande. J’ai fini par y habiter. Ce n’était pas un hasard : je baignais dans cette idée, je regardais des documentaires, je me projetais sans cesse.
+
+Tu sais ce qui m’amuse ? Avant de partir, je pouvais passer un temps fou à regarder les photos des autres. Et quand j’ai voulu te raconter l’Islande dans [*Entre deux adresses*](/about/#entre-deux-adresses), je suis revenu à une photo que j’ai prise en septembre 2017. Un peu d’écume entre deux rochers, des petits cailloux noirs…
+
+Si je l’avais mise en fond d’écran avant de partir, j’aurais été bien embêté de te dire où je voulais aller. Maintenant, rien qu’en la regardant, j’y suis. :-)
+
+Pour mon projet d’ouvrir un coffee shop, je fais exactement la même chose. Je colle des photos de cafés, je pense à l’agencement, à la formation de barista, à la gestion de la clientèle, aux moyens de paiement, aux partenariats avec des applications de livraison… Je me lève et je m’endors avec ces idées. Elles deviennent une obsession positive.
 
 Ce qui compte, ce n’est pas de savoir exactement comment tout réaliser. Ce qui compte, c’est de t’imaginer, toi, à la fin, objectif atteint. Ferme les yeux, visualise-toi en train de réussir. Cet exercice envoie à ton cerveau un signal fort : « C’est possible. » Et quand tu crois que c’est possible, tu changes ta façon d’agir, tu oses plus, tu avances.
 

@@ -29,7 +29,9 @@ Mon travail se situe à l'intersection de l'ingénierie, de la réflexion produi
 
 J'écris aussi et je tiens un journal pour clarifier mes idées, documenter ce que j'apprends et partager mes réflexions sur la technologie, le travail intentionnel et la construction d'une vie qui a du sens.
 
-## Entre deux adresses {#entre-deux-adresses}
+## Mes livres {#mes-livres}
+
+### Entre deux adresses {#entre-deux-adresses}
 
 Si je te dis que je suis parti en Guadeloupe avec un gros livre sous le bras et qu’il y avait un dragon sur la couverture, tu vas peut-être me demander si j’aime les romans fantastiques.
 
@@ -39,9 +41,9 @@ En juillet 2011, j’étais occupé à écrire mon propre langage de programmati
 
 Je te raconte ces vacances dans *Entre deux adresses – Le goût de l’aventure*. Mais pour commencer le livre, je t’emmène six ans plus tard, sur une plage de sable noir en Islande. Sur ma photo, tu verras deux rochers et un peu d’écume. Il va falloir que je te raconte le reste.
 
-Tu peux lire la troisième édition [en version brochée](https://www.amazon.fr/dp/B0HXC7JD2L) ou [sur Kindle](https://www.amazon.fr/dp/B0HXC2G1GS).
+Tu peux lire la troisième édition [en broché](https://www.amazon.fr/dp/B0HXC7JD2L), [en relié](https://www.lulu.com/shop/pierre-henry-soria/entre-deux-adresses/hardcover/product-kvq6d9m.html) ou [sur Kindle](https://www.amazon.fr/dp/B0HXC2G1GS).
 
-## La ville ouvre de l’intérieur {#mon-roman}
+### La ville ouvre de l’intérieur {#mon-roman}
 
 J’ai commencé mon roman autobiographique par l’histoire d’un monsieur dont je ne connais même pas le prénom.
 
