@@ -73,3 +73,7 @@ LLVM précise que ce tutoriel enseigne les techniques de compilation, pas toutes
 Je commencerais avec un interpréteur de quelques centaines de lignes, des tests et un REPL. J’ajouterais ensuite les variables, les fonctions, les conditions et des messages d’erreur plus précis.
 
 Le but du premier langage n’est pas de remplacer Python ou C++. Il sert à comprendre comment un texte devient une action exécutée par une machine.
+
+Si tu te demandes quel genre de bouquin j’emporte en vacances, en juillet 2011, en Guadeloupe, j’en avais un avec un dragon sur la couverture. Je lisais quelques pages sur les compilateurs, puis j’essayais d’appliquer ce que je venais de lire à mon propre langage. Autant te dire que je n’avançais pas bien vite dans ma lecture !
+
+Je raconte ces vacances dans [*Entre deux adresses – Le goût de l’aventure*](/about/#entre-deux-adresses).

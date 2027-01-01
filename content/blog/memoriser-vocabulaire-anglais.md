@@ -14,6 +14,10 @@ source_01script = "https://01script.com/comment-memoriser-mots-en-anglais/"
 
 Pendant longtemps, je mettais un film sur pause, cherchais un mot anglais, puis oubliais sa traduction quelques minutes plus tard. Le problème ne venait pas d’un manque de mémoire. Ma méthode était trop passive.
 
+Un film, tu peux le mettre sur pause. Le client qui attend son café, c’est déjà un peu plus délicat. :-)
+
+Je suis parti à Londres pour apprendre l’anglais. Je me suis retrouvé à servir du café et, au début, il a fallu qu’on m’explique le travail en français. C’est comme ça que commence le premier chapitre de [*La ville ouvre de l’intérieur*](/about/#mon-roman), le roman que je suis en train d’écrire.
+
 Lire une traduction une fois ne crée pas un souvenir solide. Il faut retrouver le mot, l’utiliser et le revoir après un délai.
 
 ## Comprendre le sens dans son contexte

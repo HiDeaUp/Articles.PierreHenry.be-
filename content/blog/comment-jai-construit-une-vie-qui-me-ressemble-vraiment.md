@@ -31,6 +31,8 @@ Ensuite, j’ai posé mes valises à Singapour, puis en Australie. J’ai voyag�
 
 En ce moment, je développe une application d’alimentation, Mnap, qui permet de scanner les aliments que tu consommes. Ce projet, je l’ai d’abord créé pour moi. C’est ce qu’on appelle le « dogfooding » : être le premier utilisateur de ce qu’on construit. Cela t’oblige à rester aligné avec tes besoins réels, pas avec une idée abstraite de ce que les autres attendent.
 
+Tiens, je viens de te raconter trois ans de ma vie à Dublin en deux phrases. Et pour [le roman que je suis en train d’écrire](/about/#mon-roman), j’ai commencé par te présenter le monsieur qui me réveillait quand je m’endormais sur mon ordinateur. Je ne t’en ai même pas parlé ici !
+
 Chaque jour, je consacre un peu de temps à Mnap. Ce travail quotidien, même minime, finit par s’accumuler et produire un effet composé. C’est pareil pour l’écriture d’un livre : mot après mot, page après page, tu avances vers ton objectif. Ce qui compte, c’est la régularité, pas la quantité d’efforts fournis en une seule fois.
 
 ## S’écouter dans les détails
