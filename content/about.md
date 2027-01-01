@@ -31,27 +31,31 @@ J'écris aussi et je tiens un journal pour clarifier mes idées, documenter ce q
 
 ## Mes livres {#mes-livres}
 
-### Entre deux adresses {#entre-deux-adresses}
+### Entre deux adresses – Le goût de l’aventure {#entre-deux-adresses}
 
-Si je te dis que je suis parti en Guadeloupe avec un gros livre sous le bras et qu’il y avait un dragon sur la couverture, tu vas peut-être me demander si j’aime les romans fantastiques.
+Pour mes vacances en Guadeloupe, j’ai emporté un gros bouquin avec un dragon sur la couverture. Tu vas me dire que j’aurais pu choisir quelque chose d’un peu plus léger pour les vacances.
 
-C’était un bouquin sur les compilateurs. :-)
+Tu as tout à fait raison. D’autant plus que, pour lire ce bouquin, j’avais aussi besoin de mon ordinateur. :-)
 
-En juillet 2011, j’étais occupé à écrire mon propre langage de programmation. Je lisais quelques pages et, évidemment, il fallait que j’essaie ce que je venais de lire.
+C’était un livre sur les compilateurs. En juillet 2011, j’écrivais mon propre langage de programmation. Comment voulais-tu que je lise la page suivante sans avoir essayé ce que je venais de lire ?
 
-Je te raconte ces vacances dans *Entre deux adresses – Le goût de l’aventure*. Mais pour commencer le livre, je t’emmène six ans plus tard, sur une plage de sable noir en Islande. Sur ma photo, tu verras deux rochers et un peu d’écume. Il va falloir que je te raconte le reste.
+Je te raconte ça dans le chapitre « Le Livre du dragon ». Mais si tu commences *Entre deux adresses* par le début, tu risques d’avoir un peu froid en maillot de bain. On est en Islande, en septembre 2017, sur une plage de petits cailloux noirs.
 
-Tu peux lire la troisième édition [en broché](https://www.amazon.fr/dp/B0HXC7JD2L), [en relié](https://www.lulu.com/shop/pierre-henry-soria/entre-deux-adresses/hardcover/product-kvq6d9m.html) ou [sur Kindle](https://www.amazon.fr/dp/B0HXC2G1GS).
+La troisième édition, *Le goût de l’aventure*, comprend huit chapitres de plus que l’édition spéciale. Tu peux commencer directement par celle-ci.
+
+[Broché sur Amazon.fr](https://www.amazon.fr/dp/B0HXC7JD2L) · [Relié sur Lulu](https://www.lulu.com/shop/pierre-henry-soria/entre-deux-adresses/hardcover/product-kvq6d9m.html) · [Version Kindle](https://www.amazon.fr/dp/B0HXC2G1GS)
 
 ### La ville ouvre de l’intérieur {#mon-roman}
 
-J’ai commencé mon roman autobiographique par l’histoire d’un monsieur dont je ne connais même pas le prénom.
+Je suis en train d’écrire un roman autobiographique. Le premier personnage que je te présente, c’est un monsieur dont je ne connais même pas le prénom.
 
-À Dublin, je passais des nuits entières à programmer dans un café ouvert 24 heures sur 24. De temps en temps, le monsieur qui s’occupait de la sécurité venait me réveiller.
+À Dublin, je passais des nuits entières à programmer dans un café ouvert 24 heures sur 24. Quand je m’endormais, le monsieur qui s’occupait de la sécurité venait me réveiller.
 
 J’aurais pu passer une demi-heure à t’expliquer ce que je faisais sur mon ordinateur. Lui, pour te raconter la même demi-heure, je pense qu’il lui aurait suffi de fermer les yeux. :-)
 
-Le livre que j’écris s’appelle *La ville ouvre de l’intérieur*. Au premier chapitre, c’est moi qui te sers le café. On est à Londres et, si tu pouvais me passer ta commande en français, ça m’aiderait énormément.
+Au premier chapitre, on change de café. On est à Londres et, cette fois-ci, c’est moi qui te sers. Tu peux me passer ta commande en français ? Je suis justement [venu apprendre l’anglais](/blog/memoriser-vocabulaire-anglais/).
+
+En anglais, je l’ai appelé [*Before the City Opens*](https://blog.pierrehenry.be/about/#my-book).
 
 ## En dehors du logiciel
 

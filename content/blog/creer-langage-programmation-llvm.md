@@ -74,6 +74,8 @@ Je commencerais avec un interpréteur de quelques centaines de lignes, des tests
 
 Le but du premier langage n’est pas de remplacer Python ou C++. Il sert à comprendre comment un texte devient une action exécutée par une machine.
 
-Si tu te demandes quel genre de bouquin j’emporte en vacances, en juillet 2011, en Guadeloupe, j’en avais un avec un dragon sur la couverture. Je lisais quelques pages sur les compilateurs, puis j’essayais d’appliquer ce que je venais de lire à mon propre langage. Autant te dire que je n’avançais pas bien vite dans ma lecture !
+Tu vois le petit `+` dans `4 + 5 * 2`, tout en haut de l’article ? Tu imagines le temps que tu peux passer à lire quelques pages si, chaque fois que tu tombes sur un petit signe de ce genre, tu veux l’essayer dans ton propre langage ?
 
-Je raconte ces vacances dans [*Entre deux adresses – Le goût de l’aventure*](/about/#entre-deux-adresses).
+En juillet 2011, je suis parti en Guadeloupe avec *Compilers: Principles, Techniques, and Tools*. Je pouvais passer un temps fou sur une seule règle. Il fallait que je pose le bouquin, que je retourne à mon code et que je voie ce que ça donnait dans le langage que j’étais en train d’écrire. Il allait s’appeler GoYa.
+
+Des années plus tard, j’ai écrit à mon tour un chapitre sur ce livre. Tu le trouveras dans [*Entre deux adresses – Le goût de l’aventure*](/about/#entre-deux-adresses). Si tu te demandes pourquoi je l’ai intitulé « Le Livre du dragon », jette un coup d’œil à la couverture du bouquin sur les compilateurs.

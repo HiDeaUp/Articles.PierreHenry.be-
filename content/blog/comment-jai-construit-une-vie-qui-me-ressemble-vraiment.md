@@ -25,13 +25,13 @@ Pour moi, ce questionnement a été un fil rouge. Il y a dix ans, je vivais à M
 
 Après Manchester, j’ai vécu à Dublin, où j’ai travaillé pour un grand site d’annonces immobilières, un peu l’équivalent du Boncoin en Irlande. J’y suis resté trois ans, puis j’ai déménagé à Wellington, en Nouvelle-Zélande. Wellington, capitale à taille humaine, m’a séduit par son ambiance et sa situation entre l’île du Nord et l’île du Sud.
 
+Tiens, je viens de te raconter mes trois ans à Dublin en deux phrases. J’ai oublié de te parler du monsieur qui venait me réveiller quand je m’endormais dans un café. Eh bien, figure-toi que c’est par lui que j’ai commencé [*La ville ouvre de l’intérieur*](/about/#mon-roman), le roman que je suis en train d’écrire.
+
 Ensuite, j’ai posé mes valises à Singapour, puis en Australie. J’ai voyagé au Canada, en Corée du Sud, en Thaïlande… Aujourd’hui, je suis à Bangkok. À chaque étape, j’ai suivi mon intuition, cette petite voix qui te dit si tu es à ta place ou non. Par exemple, les cafés en Corée du Sud sont incroyables, et j’y ai puisé une énergie nouvelle pour mes projets.
 
 ## Créer pour soi avant tout
 
 En ce moment, je développe une application d’alimentation, Mnap, qui permet de scanner les aliments que tu consommes. Ce projet, je l’ai d’abord créé pour moi. C’est ce qu’on appelle le « dogfooding » : être le premier utilisateur de ce qu’on construit. Cela t’oblige à rester aligné avec tes besoins réels, pas avec une idée abstraite de ce que les autres attendent.
-
-Tiens, je viens de te raconter trois ans de ma vie à Dublin en deux phrases. Et pour [le roman que je suis en train d’écrire](/about/#mon-roman), j’ai commencé par te présenter le monsieur qui me réveillait quand je m’endormais sur mon ordinateur. Je ne t’en ai même pas parlé ici !
 
 Chaque jour, je consacre un peu de temps à Mnap. Ce travail quotidien, même minime, finit par s’accumuler et produire un effet composé. C’est pareil pour l’écriture d’un livre : mot après mot, page après page, tu avances vers ton objectif. Ce qui compte, c’est la régularité, pas la quantité d’efforts fournis en une seule fois.
 
