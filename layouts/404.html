@@ -1,0 +1,26 @@
+{{ define "main" }}
+<section class="not-found" aria-labelledby="not-found-title">
+  <p class="not-found__eyebrow">Erreur 404</p>
+  <h1 id="not-found-title">Cette page est introuvable.</h1>
+  <p>Le lien a peut-être changé ou la page n’existe plus. Voici quelques chemins pour retrouver ta lecture.</p>
+
+  <nav class="not-found__actions" aria-label="Retrouver une page">
+    <a class="not-found__primary" href="{{ "" | relURL }}">Retour à l’accueil</a>
+    <a href="{{ "blog/" | relURL }}">Tous les articles</a>
+    <a href="{{ "about/" | relURL }}">À propos</a>
+    {{ with .Site.Params.ph7SEO.companionURL }}<a href="{{ . }}" lang="en">English articles</a>{{ end }}
+  </nav>
+
+  <h2>Articles récents</h2>
+  <ul class="not-found__posts">
+    {{ range first 4 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  </ul>
+
+  <figure class="not-found__photo">
+    <img src="{{ "images/404-livre.webp" | relURL }}" width="640" height="480" alt="Un livre ouvert sur une table près d’une fenêtre, avec une tasse à côté.">
+    <figcaption>Photo de Pierre-Henry{{ with .Site.GetPage "/blog/perdu-livre-premiere-page" }} · <a href="{{ .RelPermalink }}">Lire l’article associé</a>{{ end }}</figcaption>
+  </figure>
+</section>
+{{ end }}

@@ -1,0 +1,70 @@
+.not-found {
+  --accent: #17645f;
+  margin: 2rem 0;
+}
+
+.not-found__eyebrow {
+  margin-bottom: .25rem;
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.not-found h1 {
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .8rem 1.2rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.not-found__actions a {
+  margin: 0;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.not-found__actions .not-found__primary {
+  padding: .65rem 1rem;
+  border-radius: .5rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.not-found a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.not-found__posts {
+  padding-left: 1.3rem;
+}
+
+.not-found__posts li {
+  margin: .4rem 0;
+}
+
+.not-found__photo {
+  margin: 2rem 0 0;
+  max-width: 26rem;
+}
+
+.not-found__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .6rem;
+}
+
+.not-found__photo figcaption {
+  margin-top: .5rem;
+  font-size: .85rem;
+}
